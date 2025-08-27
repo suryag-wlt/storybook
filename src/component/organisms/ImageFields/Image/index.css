@@ -1,0 +1,123 @@
+:root {
+  --body-bg: #ffffff;
+  --Neutral-Color-White: #ffffff;
+  --primary-color: #eba928;
+  --gray-input-field-outline: #d9d9d9;
+  --multi-image-upload-text-color: #396CE8;
+  --Neutral-Color-Black: #1d1d1d;
+  --Gray-Subtitle: #b7b7b7;
+  --Gray-Line: #EFEFEF;
+  --Gray-Background: #F9F9F9;
+  --Gray-Alternate-For-Back: #979797;
+  --Primary-Color-Deactive-Color: #f3cb7e;
+  --drop-image-upload-bg-color: #F6F6F6;
+  --search-bar-bg-color: #FBFBFB;
+  --font-family: 'Readex Pro', sans-serif;
+}
+
+
+.wlt-cutoff-image-upload .img-upload-lable {
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--Neutral-Color-Black);
+  font-family: var(--font-family);
+}
+
+.wlt-cutoff-image-upload .image-upload-box {
+  border: 2px dashed var(--gray-input-field-outline);
+  padding: 20px;
+  cursor: pointer;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 225px;
+  width: 356px;
+  text-align: center;
+  overflow: hidden;
+
+}
+
+
+
+
+.wlt-cutoff-image-upload #singleimguploadContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.wlt-cutoff-image-upload #singleimguploadContent p {
+  font-family: var(--font-family);
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--Gray-Subtitle);
+}
+
+.wlt-cutoff-image-upload .image-preview {
+  width: 200px;
+  height: 200px;
+  border-radius: 6px;
+  align-items: center;
+  justify-content: center;
+}
+
+.image-preview img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+.wlt-cutoff-image-upload #singlepreviewImg {
+  border-radius: 6px;
+  max-height: inherit;
+
+}
+
+
+.wlt-cutoff-image-upload .preview-wrapper {
+  position: relative;
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+
+}
+
+.wlt-cutoff-image-upload .preview-wrapper img {
+  width: 100%;
+  height: 200px;
+  display: block;
+  object-fit: cover;
+}
+
+.wlt-cutoff-image-upload .remove-btn {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  background: var(--primary-color);
+  color: var(--Neutral-Color-White);
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  font-size: 20px;
+  line-height: 17px;
+  text-align: center;
+  cursor: pointer;
+
+}
+
+.remove-btn-icon{
+    height: 15px;
+  width: 15px;
+}
+.remove-btn-icon path{
+  stroke: var(--body-bg);
+
+}
+
+
+

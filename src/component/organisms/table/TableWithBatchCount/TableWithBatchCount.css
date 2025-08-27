@@ -1,0 +1,670 @@
+:root {
+    /* colors */
+
+    --body-bg: #ffffff;
+    --Neutral-Color-White: #ffffff;
+    --primary-color: #eba928;
+    --gray-input-field-outline: #d9d9d9;
+    --multi-image-upload-text-color: #396CE8;
+    --Neutral-Color-Black: #1d1d1d;
+    --Gray-Subtitle: #b7b7b7;
+    --Gray-Line: #EFEFEF;
+    --Gray-Background: #F9F9F9;
+    --Gray-Alternate-For-Back: #979797;
+    --Primary-Color-Deactive-Color: #f3cb7e;
+    --drop-image-upload-bg-color: #F6F6F6;
+    --search-bar-bg-color: #FBFBFB;
+    --Gray-Alternate-For-Back: #979797;
+    --Primary-Color-Background: #FEF9EE;
+    --font-size-14px: 14px;
+    --font-size-16px: 16px;
+
+    --font-family: "Readex Pro", sans-serif;
+}
+
+.MuiDataGrid-root.MuiDataGrid-root--densityStandard.MuiDataGrid-withBorderColor.MuiDataGridVariables-3851315942.css-1cid20g-MuiDataGrid-root {
+    border: none !important;
+}
+
+.MuiDataGrid-root.MuiDataGrid-root--densityStandard.MuiDataGrid-withBorderColor.MuiDataGridVariables-3851315942.css-1svxjj-MuiDataGrid-root {
+    border: none !important;
+
+}
+
+.css-1gqmilo-MuiDataGrid-columnHeaderTitle {
+    font-family: var(--font-family);
+    font-size: var(--font-size-14px);
+    font-weight: 400;
+}
+
+.MuiDataGrid-columnHeader.MuiDataGrid-columnHeader--sortable.MuiDataGrid-columnHeader--sorted.MuiDataGrid-withBorderColor {
+    border-top: 1px solid var(--border-color) !important;
+
+}
+
+.MuiSvgIcon-root.MuiSvgIcon-fontSizeMedium.MuiDataGrid-iconSeparator.css-1umw9bq-MuiSvgIcon-root {
+    display: none !important;
+}
+
+.MuiDataGrid-iconButtonContainer.css-ltf0zy-MuiDataGrid-iconButtonContainer {
+    display: none !important;
+}
+
+.MuiDataGrid-menuIcon {
+    display: none !important;
+}
+
+.MuiDataGrid-row {
+    font-family: var(--font-family);
+    font-size: var(--font-size-14px);
+    font-weight: 400;
+}
+
+.MuiDataGrid-row:hover {
+    background-color: #F5F5F5 !important;
+}
+
+.Mui-selected {
+    background-color: var(--body-bg) !important;
+}
+
+.css-1cid20g-MuiDataGrid-root .MuiDataGrid-columnHeaderTitleContainer:focus {
+    outline: none !important;
+
+}
+
+.MuiDataGrid-columnHeader {
+    outline: none !important;
+    color: var(--Gray-Subtitle);
+}
+
+.MuiDataGrid-cell:focus {
+    outline: none !important;
+
+}
+
+.css-hng75k-MuiButtonBase-root-MuiCheckbox-root.Mui-checked,
+.css-hng75k-MuiButtonBase-root-MuiCheckbox-root.MuiCheckbox-indeterminate {
+    color: var(--primary-color) !important;
+}
+
+.css-1cid20g-MuiDataGrid-root .MuiDataGrid-cell {
+    display: flex !important;
+    align-items: center !important;
+}
+
+.even-row {
+    background-color: #FBFBFB;
+}
+
+.even-row :hover {
+    background-color: #F5F5F5 !important;
+}
+
+.even-row.MuiDataGrid-row.Mui-selected {
+    background-color: #FBFBFB !important;
+}
+
+.css-1cid20g-MuiDataGrid-root .MuiDataGrid-row {
+    --rowBorderColor: none !important;
+}
+
+.MuiDataGrid-columnHeaders.css-1gtv474-MuiDataGrid-columnHeaders {
+    border-top: 1px solid #EFEFEF;
+}
+
+.css-18l11qw {
+    border-top: 1px solid #EFEFEF !important;
+}
+
+.css-1cid20g-MuiDataGrid-root .MuiDataGrid-withBorderColor {
+    border-color: #EFEFEF !important;
+}
+
+.table-container.table_with_tab .input-group {
+    position: relative;
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    flex-direction: row;
+    padding-top: 15px;
+    padding-right: 20px;
+    width: 25% !important;
+}
+
+.table-container.table_with_taba .search-input {
+    width: 261px !important;
+    height: 30px !important;
+    border: none !important;
+    border-radius: none !important;
+    background-color: var(--body-bg);
+    padding: 0 15px !important;
+    border-bottom: 1px solid var(--Gray-Line) !important;
+    font-family: var(--font-family);
+    font-size: 14px;
+    font-weight: 300;
+}
+
+.table-container.table_with_taba .header-link {
+    align-items: center !important;
+}
+
+.table-container .search-input::placeholder {
+    color: var(--Gray-Subtitle);
+
+}
+
+.MuiMenuItem-root.Mui-selected {
+    color: var(--primary-color) !important;
+}
+
+.table-item {
+    text-decoration: none !important;
+    height: 55px;
+}
+
+
+
+.table-container {
+    border: none !important;
+    background-color: var(--body-bg);
+    height: 3.438rem !important;
+}
+
+.MuiToolbar-root {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0;
+
+}
+
+.MuiTablePagination-spacer {
+    display: none;
+
+}
+
+.MuiTablePagination-selectLabel,
+.MuiTablePagination-select {
+    margin-right: 10px;
+}
+
+.MuiTablePagination-displayedRows {
+    margin-left: auto;
+}
+
+.MuiTablePagination-actions {
+    margin-left: auto;
+}
+
+.MuiToolbar-root.MuiToolbar-gutters.MuiToolbar-regular.MuiTablePagination-toolbar.css-1gak8h1-MuiToolbar-root-MuiTablePagination-toolbar {
+    justify-content: center !important;
+    display: flex !important;
+    align-items: baseline !important;
+    margin-top: 6px !important;
+}
+
+.css-mmygx2-MuiSelect-select-MuiInputBase-input.css-mmygx2-MuiSelect-select-MuiInputBase-input.css-mmygx2-MuiSelect-select-MuiInputBase-input {
+    margin-left: -12px;
+    border: 1px solid var(--gray-input-field-outline) !important;
+    border-radius: 5px;
+    padding-left: 5px !important;
+    padding: 0;
+    color: var(--Gray-Subtitle);
+}
+
+.MuiPaper-root.MuiPaper-elevation.MuiPaper-rounded.MuiPaper-elevation8.MuiPopover-paper.MuiMenu-paper.css-1tktgsa-MuiPaper-root-MuiPopover-paper-MuiMenu-paper {
+    min-width: 50px !important;
+
+
+}
+
+.css-wlsqrd-MuiButtonBase-root-MuiMenuItem-root-MuiTablePagination-menuItem {
+    padding: 6px 13px !important;
+}
+
+.css-w76bbz-MuiSelect-select-MuiInputBase-input-MuiOutlinedInput-input.css-w76bbz-MuiSelect-select-MuiInputBase-input-MuiOutlinedInput-input.css-w76bbz-MuiSelect-select-MuiInputBase-input-MuiOutlinedInput-input {
+    width: 42px;
+    padding: 0 7px !important;
+    margin-left: 5px;
+}
+
+.css-1ll44ll-MuiOutlinedInput-notchedOutline:focus {
+    border: none !important;
+    outline: none !important;
+}
+
+.css-d551zc-MuiSvgIcon-root-MuiSelect-icon:focus {
+    outline: none !important;
+    border: none !important;
+}
+
+.subscription-status {
+    border: none !important;
+    font-size: 14px !important;
+    font-weight: 400;
+    color: var(--Gray-Subtitle) !important;
+
+}
+
+.subscription-status-form:focus {
+    border: none !important;
+}
+
+Select:focus {
+    border: none !important;
+    outline: none !important;
+}
+
+MenuItem {
+    font-size: 14px;
+}
+
+.dropdown-button {
+    text-transform: "none" !important;
+    color: var(--Gray-Subtitle) !important;
+    font-family: var(--font-family) !important;
+    font-size: var(--font-size-14px) !important;
+    font-weight: 400;
+}
+
+MuiButtonBase-root MuiMenuItem-root MuiMenuItem-gutters MuiMenuItem-root MuiMenuItem-gutters css-1rju2q6-MuiButtonBase-root-MuiMenuItem-root.Mui-selected {
+
+    color: var(--primary-color) !important;
+}
+
+.Mui-selected .css-r3djoj-MuiTouchRipple-root {
+    color: var(--primary-color);
+}
+
+.css-1uent87-MuiButtonBase-root-MuiButton-root:hover {
+    background-color: var(--body-bg) !important;
+}
+
+.css-hng75k-MuiButtonBase-root-MuiCheckbox-root {
+    color: #D9D9D9 !important;
+
+}
+
+.css-ptw7dq-MuiDataGrid-selectedRowCount {
+    display: none !important;
+}
+
+.css-1cid20g-MuiDataGrid-root .MuiDataGrid-columnHeader:focus-within,
+.css-1cid20g-MuiDataGrid-root .MuiDataGrid-cell:focus-within {
+    outline: none !important;
+    border: none !important;
+}
+
+.css-15lx25q-MuiDataGrid-footerContainer {
+    display: none !important;
+}
+
+.pagination {
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--body-bg);
+    border-top: 1px solid var(--Gray-Background);
+    height: 64px;
+    align-items: center;
+}
+
+.css-188y7zq-MuiButtonBase-root-MuiPaginationItem-root {
+    background-color: var(--body-bg) !important;
+    border: none !important;
+    color: var(--Gray-Alternate-For-Back) !important;
+}
+
+
+.Mui-selected.MuiPaginationItem-page.css-188y7zq-MuiButtonBase-root-MuiPaginationItem-root {
+    background-color: var(--primary-color) !important;
+    color: var(--body-bg) !important;
+    border-radius: 2px !important;
+
+}
+
+.css-1xra8g6-MuiPagination-root {
+    padding-right: 20px;
+
+}
+
+.MuiPaginationItem-root.MuiPaginationItem-previousNext[aria-label="Go to previous page"]::after {
+    content: "Pre";
+    padding-left: 6px;
+
+}
+
+.MuiPaginationItem-root.MuiPaginationItem-previousNext[aria-label="Go to next page"]::before {
+    content: "Nex";
+    padding-right: 6px;
+}
+
+
+.css-sc8y68-MuiInputBase-root-MuiOutlinedInput-root-MuiSelect-root {
+    border: none !important;
+    outline: none !important;
+    padding-left: 20px !important;
+}
+
+.Items_per_page.MuiSelect-root.css-sc8y68-MuiInputBase-root-MuiOutlinedInput-root-MuiSelect-root::before {
+    content: "Items per page";
+    font-family: var(--font-family);
+    font-size: 14px;
+    color: var(--Gray-Alternate-For-Back);
+    font-weight: 400;
+
+}
+
+.css-1ll44ll-MuiOutlinedInput-notchedOutline {
+    border-style: none !important;
+}
+
+
+.css-w76bbz-MuiSelect-select-MuiInputBase-input-MuiOutlinedInput-input {
+    border: 1px solid var(--gray-input-field-outline) !important;
+    height: 20px !important;
+}
+
+.Items_per_page.Mui-focused {
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+
+.Items_per_page.Mui-focused .MuiOutlinedInput-notchedOutline {
+    border-color: transparent !important;
+}
+
+.Items_per_page.Mui-focused .MuiSelect-select {
+    background-color: transparent !important;
+}
+
+.custom-select-dropdown {
+    width: 20px !important;
+    max-height: 250px;
+    margin-left: 135px;
+}
+
+.css-1rju2q6-MuiButtonBase-root-MuiMenuItem-root.Mui-selected {
+    color: var(--primary-color) !important;
+}
+
+
+
+.custom-tooltip-chat,
+.custom-tooltip-view,
+.custom-tooltip-edit,
+.custom-tooltip-delete {
+    background-color: #333 !important;
+    color: #fff !important;
+    border-radius: 0 !important;
+    height: 25px !important;
+    font-family: var(--font-family);
+    font-size: 10px !important;
+    font-weight: 500;
+    top: 10px;
+}
+
+.header_link {
+    padding-left: 10px;
+}
+
+.tab-link {
+    background: none;
+    border: none;
+    font-weight: 600;
+    color: var(--Gray-Subtitle);
+    padding: 14px 10px;
+    font-size: 14px;
+    font-family: var(--font-family);
+    font-weight: 400;
+    height: 55px;
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    justify-content: center;
+
+}
+
+.tab-link.active {
+    color: var(--primary-color);
+    padding-bottom: 15px;
+    border-bottom: 2px solid var(--primary-color);
+    position: relative;
+    height: 55px;
+}
+
+.search-input {
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    border-right: none;
+}
+
+.icon {
+    padding: 0 5px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+
+
+.tab-link .badge {
+    height: 24px;
+    width: 24px;
+    background-color: var(--Gray-Subtitle);
+    color: var(--body-bg);
+    font-size: 14px;
+    font-family: var(--font-family);
+    font-weight: 400;
+    border-radius: 50%;
+    padding: 4px;
+}
+
+.tab-link .badge-active {
+    background-color: var(--primary-color);
+    color: var();
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 
+const activeRows: User[] = [
+  {
+    id: 1,
+    s_no: 1,
+    offer_title: "Buy 2 Get 2",
+    offer_starts_at: "27th Sep 2024",
+    offer_ends_at: "30th Sep 2024",
+    posted_date: "15th Sep 2024",
+    user_engagement: "1,542",
+  },
+  {
+    id: 2,
+    s_no: 2,
+    offer_title: "Buy 2 Get 2",
+    offer_starts_at: "01st Aug 2024",
+    offer_ends_at: "15th Aug 2024",
+    posted_date: "10th Aug 2024",
+    user_engagement: "5,541",
+  },
+  {
+    id: 3,
+    s_no: 3,
+    offer_title: "Summer Combo",
+    offer_starts_at: "10th Jul 2024",
+    offer_ends_at: "20th Jul 2024",
+    posted_date: "5th Jul 2024",
+    user_engagement: "2,431",
+  },
+  {
+    id: 4,
+    s_no: 4,
+    offer_title: "Flat 50% Off",
+    offer_starts_at: "01st Dec 2024",
+    offer_ends_at: "05th Dec 2024",
+    posted_date: "28th Nov 2024",
+    user_engagement: "4,983",
+  },
+  {
+    id: 5,
+    s_no: 5,
+    offer_title: "New Year Blast",
+    offer_starts_at: "30th Dec 2024",
+    offer_ends_at: "01st Jan 2025",
+    posted_date: "20th Dec 2024",
+    user_engagement: "6,123",
+  },
+  {
+    id: 6,
+    s_no: 6,
+    offer_title: "Diwali Dhamaka",
+    offer_starts_at: "10th Nov 2024",
+    offer_ends_at: "15th Nov 2024",
+    posted_date: "1st Nov 2024",
+    user_engagement: "7,002",
+  },
+  {
+    id: 7,
+    s_no: 7,
+    offer_title: "Winter Warmers",
+    offer_starts_at: "05th Jan 2025",
+    offer_ends_at: "12th Jan 2025",
+    posted_date: "1st Jan 2025",
+    user_engagement: "3,876",
+  },
+  {
+    id: 8,
+    s_no: 8,
+    offer_title: "Flash Friday",
+    offer_starts_at: "18th Oct 2024",
+    offer_ends_at: "19th Oct 2024",
+    posted_date: "15th Oct 2024",
+    user_engagement: "2,954",
+  },
+  {
+    id: 9,
+    s_no: 9,
+    offer_title: "Weekend Steals",
+    offer_starts_at: "22nd Jun 2024",
+    offer_ends_at: "23rd Jun 2024",
+    posted_date: "20th Jun 2024",
+    user_engagement: "1,983",
+  },
+  {
+    id: 10,
+    s_no: 10,
+    offer_title: "Mega Savings",
+    offer_starts_at: "15th Oct 2024",
+    offer_ends_at: "20th Oct 2024",
+    posted_date: "10th Oct 2024",
+    user_engagement: "6,741",
+  },
+  {
+    id: 11,
+    s_no: 11,
+    offer_title: "Buy One Get One",
+    offer_starts_at: "05th Sep 2024",
+    offer_ends_at: "10th Sep 2024",
+    posted_date: "01st Sep 2024",
+    user_engagement: "4,001",
+  },
+  {
+    id: 12,
+    s_no: 12,
+    offer_title: "Monsoon Bonanza",
+    offer_starts_at: "01st Jul 2024",
+    offer_ends_at: "07th Jul 2024",
+    posted_date: "28th Jun 2024",
+    user_engagement: "3,211",
+  },
+  {
+    id: 13,
+    s_no: 13,
+    offer_title: "Festival Sale",
+    offer_starts_at: "20th Oct 2024",
+    offer_ends_at: "25th Oct 2024",
+    posted_date: "18th Oct 2024",
+    user_engagement: "7,100",
+  },
+  {
+    id: 14,
+    s_no: 14,
+    offer_title: "Back to School",
+    offer_starts_at: "10th Jun 2024",
+    offer_ends_at: "17th Jun 2024",
+    posted_date: "5th Jun 2024",
+    user_engagement: "2,875",
+  },
+  {
+    id: 15,
+    s_no: 15,
+    offer_title: "Tech Tuesday",
+    offer_starts_at: "06th Aug 2024",
+    offer_ends_at: "06th Aug 2024",
+    posted_date: "01st Aug 2024",
+    user_engagement: "5,343",
+  },
+  {
+    id: 16,
+    s_no: 16,
+    offer_title: "Midweek Madness",
+    offer_starts_at: "03rd Jul 2024",
+    offer_ends_at: "03rd Jul 2024",
+    posted_date: "30th Jun 2024",
+    user_engagement: "2,657",
+  },
+  {
+    id: 17,
+    s_no: 17,
+    offer_title: "Stock Clearance",
+    offer_starts_at: "20th Aug 2024",
+    offer_ends_at: "25th Aug 2024",
+    posted_date: "18th Aug 2024",
+    user_engagement: "3,954",
+  },
+  {
+    id: 18,
+    s_no: 18,
+    offer_title: "Epic Deals",
+    offer_starts_at: "01st Oct 2024",
+    offer_ends_at: "05th Oct 2024",
+    posted_date: "28th Sep 2024",
+    user_engagement: "6,002",
+  },
+  {
+    id: 19,
+    s_no: 19,
+    offer_title: "Flash Sale",
+    offer_starts_at: "08th Sep 2024",
+    offer_ends_at: "09th Sep 2024",
+    posted_date: "6th Sep 2024",
+    user_engagement: "2,893",
+  },
+  {
+    id: 20,
+    s_no: 20,
+    offer_title: "Prime Week",
+    offer_starts_at: "25th Nov 2024",
+    offer_ends_at: "01st Dec 2024",
+    posted_date: "20th Nov 2024",
+    user_engagement: "8,421",
+  },
+]; */

@@ -1,0 +1,131 @@
+:root {
+  --body-bg: #ffffff;
+  --Neutral-Color-White: #ffffff;
+  --primary-color: #eba928;
+  --gray-input-field-outline: #d9d9d9;
+  --multi-image-upload-text-color: #396CE8;
+  --Neutral-Color-Black: #1d1d1d;
+  --Gray-Subtitle: #b7b7b7;
+  --Gray-Line: #EFEFEF;
+  --Gray-Background: #F9F9F9;
+  --Gray-Alternate-For-Back: #979797;
+  --Primary-Color-Deactive-Color: #f3cb7e;
+  --drop-image-upload-bg-color: #F6F6F6;
+  --search-bar-bg-color: #FBFBFB;
+  --font-family: 'Readex Pro', sans-serif;
+}
+
+
+
+.wlt-cutoff-date-picker {
+  font-family: var(--font-family);
+  font-size: 14px;
+  font-weight:400 ;
+  
+}
+
+
+.wlt-cutoff-date-picker span {
+  margin-top: 0.313rem;
+}
+
+.css-1hgcujo-MuiPickersInputBase-root-MuiPickersOutlinedInput-root {
+  height: 44px ;
+}
+
+.css-1wqp779-MuiFormControl-root-MuiPickersTextField-root {
+  min-width: 100% !important;
+}
+
+.Mui-focused:focus {
+  border: none !important;
+}
+
+.Mui-focused fieldset:hover {
+  border-color: none !important;
+  outline: none !important;
+}
+
+.Mui-focused fieldset {
+  border-color: var(--gray-input-field-outline) !important;
+  border: 1px solid var(--gray-input-field-outline) !important;
+}
+
+.css-4k4mmf-MuiButtonBase-root-MuiPickersDay-root.Mui-selected {
+  background-color: var(--Primary-Color-Deactive-Color) !important;
+  border: 1px solid var(--primary-color) !important;
+  color: var(--Neutral-Color-Black) !important;
+}
+
+.css-qct7wd-MuiButtonBase-root-MuiPickersDay-root.Mui-selected {
+  background-color: var(--Primary-Color-Deactive-Color) !important;
+  border: 1px solid var(--primary-color) !important;
+  color: var(--Neutral-Color-Black) !important;
+}
+.css-qct7wd-MuiButtonBase-root-MuiPickersDay-root.Mui-selected:hover {
+  background-color: var(--body-bg) !important;
+  border: 1px solid var(--primary-color) !important;
+  color: var(--Neutral-Color-Black) !important;
+}
+
+.css-qct7wd-MuiButtonBase-root-MuiPickersDay-root:not(.Mui-selected) {
+  border: 1px solid var(--primary-color) !important;
+  color: var(--primary-color) !important;
+}
+
+.css-qct7wd-MuiButtonBase-root-MuiPickersDay-root {
+  -webkit-tap-highlight-color: var(--body-bg) !important;
+  background-color: var(--body-bg) !important;
+}
+
+
+.css-4k4mmf-MuiButtonBase-root-MuiPickersDay-root:hover {
+  background-color: var(--Primary-Color-Deactive-Color) !important;
+}
+
+.css-17f9e7e-MuiTypography-root-MuiDayCalendar-weekDayLabel {
+  color: var(--Neutral-Color-Black) !important;
+  font-weight: bold !important;
+}
+
+.MuiPickersOutlinedInput-notchedOutline:hover {
+  border: none !important;
+  outline: none !important;
+}
+
+.wlt-cutoff-date-picker .MuiIconButton-root {
+  color: var(--Gray-Subtitle);
+
+}
+
+.css-lqwr9g-MuiPickersOutlinedInput-notchedOutline {
+  border-color: var(--gray-input-field-outline) !important;
+}
+
+.css-1ysp02-MuiButtonBase-root-MuiIconButton-root:hover {
+  color: var(--Neutral-Color-Black) !important;
+}
+
+.Mui-selected.css-1mvmid-MuiYearCalendar-button {
+  background-color: var(--primary-color) !important;
+}
+
+.css-1mvmid-MuiYearCalendar-button.Mui-selected {
+  color: var(--body-bg) !important;
+  background-color: var(--primary-color) !important;
+  padding: 5px 0 5px 0 !important;
+
+}
+
+.css-1mvmid-MuiYearCalendar-button {
+  padding: 5px 0 5px 0 !important;
+}
+
+.css-1mvmid-MuiYearCalendar-button:hover {
+  background-color: #FEF9EE !important;
+}
+
+.css-1mvmid-MuiYearCalendar-button.Mui-selected:hover {
+  background-color: var(--primary-color) !important;
+  color: #252525 !important;
+}

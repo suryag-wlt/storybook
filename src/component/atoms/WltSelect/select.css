@@ -1,0 +1,120 @@
+:root {
+  --body-bg: #ffffff;
+  --Neutral-Color-White: #ffffff;
+  --primary-color: #EBA928;
+  --Primary-Color-Background: #FEF9EE;
+  --gray-input-field-outline: #d9d9d9;
+  --multi-image-upload-text-color: #396CE8;
+  --Neutral-Color-Black: #1d1d1d;
+  --Gray-Subtitle: #b7b7b7;
+  --Gray-Line: #EFEFEF;
+  --Gray-Background: #F9F9F9;
+  --Gray-Alternate-For-Back: #979797;
+  --Primary-Color-Deactive-Color: #f3cb7e;
+  --drop-image-upload-bg-color: #F6F6F6;
+  --search-bar-bg-color: #FBFBFB;
+  --font-family: 'Readex Pro', sans-serif;
+  --font-size-10px: 10px;
+  --font-size-12px: 12px;
+  --font-size-14px: 14px;
+  --font-size-16px: 16px;
+  --font-weight-300: 300;
+  --font-weight-400: 400;
+  --font-weight-500: 500;
+  --font-weight-600: 600;
+}
+
+.wlt-custom-select {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+}
+
+.wlt-label {
+  font-size: var(--font-size-14px);
+  margin-bottom: 4px;
+  display: block;
+  color: #333;
+}
+
+.wlt-select-box {
+  border: 1px solid var(--Gray-Line);
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  background: var(--Neutral-Color-White);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  min-height: 40px;
+}
+
+.wlt-select-box:hover {
+  border-color: var(--primary-color);
+}
+
+.wlt-select-box.disabled {
+  background: var(--Gray-Background);
+  cursor: not-allowed;
+}
+
+.wlt-arrow {
+  font-size: 12px;
+  color: #999;
+  display: flex;
+  align-items: center;
+  transition: transform 0.2s ease-in-out;
+}
+
+.wlt-options-list {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background: var(--body-bg);
+  border: 1px solid var(--gray-input-field-outline);
+  max-height: 200px;
+  overflow-y: auto;
+  z-index: 99;
+  margin-top: 4px;
+  border-radius: 6px;
+  padding: 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.wlt-options-list li {
+  padding: 10px 12px;
+  list-style: none;
+  font-size: var(--font-size-14px);
+  transition: background-color 0.2s;
+}
+
+.wlt-option {
+  cursor: pointer;
+}
+
+.wlt-option:hover {
+  background-color: var(--Primary-Color-Background);
+}
+
+.wlt-option.selected {
+  color: var(--primary-color);
+  font-weight: var(--font-weight-500);
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+  .wlt-custom-select {
+    max-width: 100%;
+  }
+
+  .wlt-options-list li {
+    padding: 8px 10px;
+  }
+
+  .wlt-select-box {
+    font-size: var(--font-size-14px);
+    padding: 8px 10px;
+  }
+}

@@ -1,0 +1,137 @@
+:root {
+    /* colors */
+
+    --body-bg: #ffffff;
+    --Neutral-Color-White: #ffffff;
+    --primary-color: #eba928;
+    --gray-input-field-outline: #d9d9d9;
+    --multi-image-upload-text-color: #396CE8;
+    --Neutral-Color-Black: #1d1d1d;
+    --Gray-Subtitle: #b7b7b7;
+    --Gray-Line: #EFEFEF;
+    --Gray-Background: #F9F9F9;
+    --Gray-Alternate-For-Back: #979797;
+    --Primary-Color-Deactive-Color: #f3cb7e;
+    --drop-image-upload-bg-color: #F6F6F6;
+    --search-bar-bg-color: #FBFBFB;
+    --Gray-Alternate-For-Back: #979797;
+    --Primary-Color-Background: #FEF9EE;
+    --font-size-14px: 14px;
+    --font-size-16px: 16px;
+
+    --font-family: "Readex Pro", sans-serif;
+}
+
+.MuiDataGrid-root.MuiDataGrid-root--densityStandard.MuiDataGrid-withBorderColor.MuiDataGridVariables-3851315942.css-1cid20g-MuiDataGrid-root {
+    border: none !important;
+}
+
+.MuiDataGrid-root.MuiDataGrid-root--densityStandard.MuiDataGrid-withBorderColor.MuiDataGridVariables-3851315942.css-1svxjj-MuiDataGrid-root {
+    border: none !important;
+
+}
+
+.css-1gqmilo-MuiDataGrid-columnHeaderTitle {
+    font-family: var(--font-family);
+    font-size: var(--font-size-14px);
+    font-weight: 400;
+}
+
+.MuiDataGrid-columnHeader.MuiDataGrid-columnHeader--sortable.MuiDataGrid-columnHeader--sorted.MuiDataGrid-withBorderColor {
+    border-top: 1px solid var(--border-color) !important;
+
+}
+
+.MuiSvgIcon-root.MuiSvgIcon-fontSizeMedium.MuiDataGrid-iconSeparator.css-1umw9bq-MuiSvgIcon-root {
+    display: none !important;
+}
+
+.MuiDataGrid-iconButtonContainer.css-ltf0zy-MuiDataGrid-iconButtonContainer {
+    display: none !important;
+}
+
+.MuiDataGrid-menuIcon {
+    display: none !important;
+}
+
+.MuiDataGrid-row {
+    font-family: var(--font-family);
+    font-size: var(--font-size-14px);
+    font-weight: 400;
+    height: auto !important;
+    min-height: 60px !important;
+    max-height: 100% !important;
+}
+
+.MuiDataGrid-row:hover {
+    background-color: #F5F5F5 !important;
+}
+
+.Mui-selected {
+    background-color: var(--body-bg) !important;
+}
+
+.css-1cid20g-MuiDataGrid-root .MuiDataGrid-columnHeaderTitleContainer:focus {
+    outline: none !important;
+
+}
+
+.MuiDataGrid-columnHeader {
+    outline: none !important;
+    color: var(--Gray-Subtitle);
+}
+
+.MuiDataGrid-cell:focus {
+    outline: none !important;
+
+}
+
+.css-hng75k-MuiButtonBase-root-MuiCheckbox-root.Mui-checked,
+.css-hng75k-MuiButtonBase-root-MuiCheckbox-root.MuiCheckbox-indeterminate {
+    color: var(--primary-color) !important;
+}
+
+.css-1cid20g-MuiDataGrid-root .MuiDataGrid-cell {
+    display: flex !important;
+    align-items: center !important;
+}
+
+
+.MuiDataGrid-cell.MuiDataGrid-cell--textLeft.review-cell{
+    height: auto !important;
+    line-height: 18px!important;
+}
+.css-11dqcl8-MuiDataGrid-virtualScrollerRenderZone{
+    position: relative !important;
+}
+.even-row {
+    background-color: #FBFBFB;
+}
+
+.even-row :hover {
+    background-color: #F5F5F5 !important;
+}
+
+.pagination {
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--body-bg);
+    border-top: 1px solid var(--Gray-Background);
+    height: 64px;
+    align-items: center;
+}
+
+
+.review-cell {
+  white-space: normal !important;
+  word-break: break-word !important;         
+  text-align: left !important;               
+  display: flex !important;
+  align-items: flex-start !important;        
+  padding: 8px 12px !important;              
+  line-height: 1.5 !important;
+  font-size: 14px !important;
+  font-weight: 400;
+  font-family: var(--font-family);
+  color: var(--Gray-Subtitle);
+}

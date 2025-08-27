@@ -1,0 +1,358 @@
+.wlt_cutoff_charts_card {
+  padding-left: 0 !important;
+}
+
+.wlt_cutoff_dash_card {
+  justify-content: space-between;
+  justify-content: flex-start;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.wlt_cutoff_dash_card .card {
+  border: none;
+  width: 300px;
+  height: 100px;
+  padding: 10px 15px;
+
+}
+
+.wlt_cutoff_dash_card_amount h1 {
+  font-weight: 500;
+  font-size: 34px;
+  line-height: 24px;
+  color: #323232;
+
+  letter-spacing: -1px;
+}
+
+
+.wlt_cutoff_dash_card_body {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.wlt_cutoff_dash_icon {
+  width: 42px;
+  height: 42px;
+
+}
+
+.wlt_cutoff_dash_card-title {
+  font-size: 14px;
+  font-weight: 400;
+  text-align: start;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  width: 212px;
+}
+
+.wlt_cutoff_dash_card-title span {
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--Gray-Alternate-For-Back);
+}
+
+.wlt_cutoff_bar_charts {
+
+  height: 100%;
+}
+
+.wlt_cutoff_bar_charts,
+.wlt_cutoff_sale_charts,
+.wlt_cutoff_age_charts,
+.wlt-cutoff-dash-tabel {
+  background-color: var(--body-bg);
+  padding: 10px 0;
+}
+
+.apexcharts-toolbar {
+  display: none !important;
+}
+
+.wlt_cutoff_tooltip {
+  background: #fff;
+  padding: 10px;
+  border: none;
+  border-radius: 4px;
+  text-align: start;
+  font-size: 12px;
+  font-weight: 500;
+  max-width: 400px;
+}
+
+.wlt_cutoff_tooltip .tooltip_title {
+  font-weight: 500;
+  font-size: 12px;
+  color: var(--Neutral-Color-Black);
+  text-wrap: wrap;
+}
+
+.wlt_cutoff_tooltip .tooltip_subtext {
+  font-size: 10px;
+  font-weight: 400;
+  color: var(--Gray-Alternate-For-Back);
+
+}
+
+.wlt_cutoff_tooltip .tooltip_meta {
+  font-weight: 400;
+  font-size: 10px;
+  color: var(--Gray-Alternate-For-Back);
+}
+
+.wlt_cutoff_bar_chart_title,
+.wlt_cutoff_sale_chart_title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--Neutral-Color-Black);
+  margin: 0;
+}
+
+.wlt_cutoff_bar_chart {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.wlt_cutoff_bar_ReactApexChart {
+  position: relative;
+  max-width: 600px;
+
+}
+
+.wlt_cutoff_bar_ReactApexChart::before {
+  content: "";
+  position: absolute;
+  top: 25px;
+  left: 26px;
+  width: 1px;
+  height: 88%;
+  background-color: var(--gray-input-field-outline);
+}
+
+
+
+.wlt_cutoff_charts_card .Wlt_cutoff_donut_chart {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.wlt_cutoff_charts_card .Wlt_cutoff_donut_chart_center_content {
+  position: absolute;
+  top: 42%;
+  left: 44%;
+}
+
+.wlt_cutoff_charts_card .Wlt_cutoff_donut_chart_center_content h2 {
+  font-size: 40px;
+  font-weight: 600;
+  margin: 0;
+  color: #000;
+}
+
+.wlt_cutoff_charts_card .Wlt_cutoff_donut_chart_center_content p {
+  font-size: 14px;
+  color: #777;
+  margin: 0;
+}
+
+.wlt_cutoff_bar_chart .Wlt_cutoff_donut_chart .Wlt_cutoff_donut_chart_ReactApexChart {
+  width: 400px;
+}
+
+.apexcharts-legend.apexcharts-align-center.apx-legend-position-right {
+  display: none !important;
+}
+
+
+
+/* Offers Sales Insights */
+.wlt_cutoff_donut_chart_tooltip {
+  background: var(--body-bg);
+  padding: 10px;
+  font-size: 13px;
+  color: var(--Neutral-Color-Black);
+  box-shadow: none;
+  position: relative;
+}
+
+
+
+/* age analytics chart */
+.wlt_cutofff_chart {
+  position: relative;
+}
+
+.wlt_cutofff_chart::before {
+  content: "";
+  position: absolute;
+  top: 24px;
+  left: 54px;
+  width: 1px;
+  height: 85%;
+  background-color: var(--gray-input-field-outline);
+}
+
+.wlt_cutoff_bar_chart_Nav_link,
+.wlt_cutoff_sale_chart_Nav_link {
+  display: flex;
+  justify-content: space-between;
+}
+
+.wlt_cutoff_age_chart_title,
+.wlt_cutoff_sale_chart_title {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.wlt_cutoff_age_chart_title span {
+  padding-left: 24px;
+  color: var(--Gray-Subtitle);
+  font-size: 10px;
+  text-align: center;
+  font-family: 400;
+}
+
+
+.wlt_cutoff_tab_nav,
+.wlt_cutoff_sale_tab_nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-right: 10px;
+  cursor: pointer;
+
+}
+
+
+.wlt_cutoff_tab_nav .btn-link {
+  background: none;
+  border: none;
+  font-size: 14px;
+  color: var(--Gray-Subtitle);
+  padding: 4px 0;
+  position: relative;
+  transition: all 0.2s ease;
+  text-decoration: none;
+}
+
+
+.wlt_cutoff_tab_nav .btn-link:hover {
+  color: var(--primary-color);
+}
+
+
+.wlt_cutoff_tab_nav .btn-link.active .tab-name {
+  color: var(--Neutral-Color-Black);
+}
+
+.wlt_cutoff_tab_nav .btn-link.active .tab-count {
+  color: var(--Gray-Subtitle);
+}
+
+.wlt_cutoff_tab_nav .btn-link.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 100%;
+  height: 2px;
+  background-color: var(--primary-color);
+  border-radius: 4px;
+}
+
+.tab-btn {
+  font-size: 14px;
+  color: #333;
+  font-weight: 400;
+  text-decoration: none;
+  margin-right: 12px;
+}
+
+.wlt_cutoff_tab_nav .tab-name {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.wlt_cutoff_tab_nav .tab-count {
+  font-size: 12px;
+  font-weight: 400;
+
+}
+
+.apexcharts-datalabels text tspan:nth-child(2) {
+  fill: #979797 !important;
+  font-size: 11px;
+}
+
+.apexcharts-datalabel {
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  color: #333 !important;
+}
+
+.wlt_cutoff_age_analyics_chart .apexcharts-grid-borders,
+.wlt_cutoff_bar_chart_ReactApexChart .apexcharts-grid-borders {
+  display: none !important;
+}
+
+
+
+
+
+
+/* sale overview  */
+.wlt_cutoff_sale_tab_nav span {
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--Gray-Subtitle);
+  padding-bottom: 5px;
+  transition: all 0.3s ease;
+}
+
+.wlt_cutoff_sale_tab_nav span:hover {
+  color: #f7a600;
+}
+
+.wlt_cutoff_sale_tab_nav span.active {
+  border-bottom: 2px solid var(--primary-color);
+  color: var(--Neutral-Color-Black);
+}
+
+.custom-icon {
+  width: 28px;
+  height: 28px;
+  fill: #ff6600;
+  stroke: red;
+  transition: 0.3s ease;
+}
+
+.custom-icon:hover {
+  stroke: #00bfff;
+}
+
+
+
+
+
+
+
+
+.wlt_cutoff_sale_card .col-3 {
+  width: 318px;
+  padding: 10px 0;
+}
+
+.pencil-icon path {
+  fill: #ffffff;
+}
+.pencil2-icon path {
+  fill: var(--primary-color);
+}

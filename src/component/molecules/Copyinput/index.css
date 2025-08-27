@@ -1,0 +1,48 @@
+:root {
+    --body-bg: #ffffff;
+    --Neutral-Color-White: #ffffff;
+    --primary-color: #eba928;
+    --gray-input-field-outline: #d9d9d9;
+    --multi-image-upload-text-color: #396CE8;
+    --Neutral-Color-Black: #1d1d1d;
+    --Gray-Subtitle: #b7b7b7;
+    --Gray-Line: #EFEFEF;
+    --Gray-Background: #F9F9F9;
+    --Gray-Alternate-For-Back: #979797;
+    --Primary-Color-Deactive-Color: #f3cb7e;
+    --drop-image-upload-bg-color: #F6F6F6;
+    --search-bar-bg-color: #FBFBFB;
+   --font-family: 'Readex Pro', sans-serif;
+}
+.wlt-cutoff-copy-input{
+  text-align:start ;
+}
+.input-group {
+  font-family: var(--font-family);
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.form-control {
+  font-family: var(--font-family);
+  font-size: 14px;
+  font-weight: 400;
+  background-color: var(--body-bg);
+}
+
+.input-group-text {
+  background-color: var(--body-bg);
+  cursor: pointer;
+}
+.form-control:focus{
+  border-color: var(--gray-input-field-outline) !important;
+  box-shadow: none !important;
+}
+
+.copied path{
+  fill: var(--primary-color);
+}
+.default path
+{
+  fill: var(--Gray-Subtitle);
+}

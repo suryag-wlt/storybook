@@ -1,0 +1,401 @@
+:root {
+    /* colors */
+
+    --body-bg: #ffffff;
+    --Neutral-Color-White: #ffffff;
+    --primary-color: #eba928;
+    --gray-input-field-outline: #d9d9d9;
+    --multi-image-upload-text-color: #396CE8;
+    --Neutral-Color-Black: #1d1d1d;
+    --Gray-Subtitle: #b7b7b7;
+    --Gray-Line: #EFEFEF;
+    --Gray-Background: #F9F9F9;
+    --Gray-Alternate-For-Back: #979797;
+    --Primary-Color-Deactive-Color: #f3cb7e;
+    --drop-image-upload-bg-color: #F6F6F6;
+    --search-bar-bg-color: #FBFBFB;
+    --Gray-Alternate-For-Back: #979797;
+    --Primary-Color-Background: #FEF9EE;
+    --font-size-14px: 14px;
+    --font-size-16px: 16px;
+
+    --font-family: "Readex Pro", sans-serif;
+}
+
+.MuiDataGrid-root.MuiDataGrid-root--densityStandard.MuiDataGrid-withBorderColor.MuiDataGridVariables-3851315942.css-1cid20g-MuiDataGrid-root {
+    border: none !important;
+}
+
+.MuiDataGrid-root.MuiDataGrid-root--densityStandard.MuiDataGrid-withBorderColor.MuiDataGridVariables-3851315942.css-1svxjj-MuiDataGrid-root {
+    border: none !important;
+
+}
+.css-1gqmilo-MuiDataGrid-columnHeaderTitle{
+    font-family: var(--font-family);
+    font-size: var(--font-size-14px);
+    font-weight: 400;
+}
+.MuiDataGrid-columnHeader.MuiDataGrid-columnHeader--sortable.MuiDataGrid-columnHeader--sorted.MuiDataGrid-withBorderColor {
+    border-top: 1px solid var(--border-color) !important;
+    
+}
+
+.MuiSvgIcon-root.MuiSvgIcon-fontSizeMedium.MuiDataGrid-iconSeparator.css-1umw9bq-MuiSvgIcon-root {
+    display: none !important;
+}
+
+.MuiDataGrid-iconButtonContainer.css-ltf0zy-MuiDataGrid-iconButtonContainer {
+    display: none !important;
+}
+
+.MuiDataGrid-menuIcon {
+    display: none !important;
+}
+.MuiDataGrid-row{
+    font-family: var(--font-family);
+    font-size: var(--font-size-14px);
+    font-weight: 400;
+}
+.MuiDataGrid-row:hover {
+    background-color: #F5F5F5 !important;
+}
+
+.Mui-selected {
+    background-color: var(--body-bg) !important;
+}
+
+.css-1cid20g-MuiDataGrid-root .MuiDataGrid-columnHeaderTitleContainer:focus {
+    outline: none !important;
+
+}
+
+.MuiDataGrid-columnHeader {
+    outline: none !important;
+    color: var(--Gray-Subtitle);
+}
+
+.MuiDataGrid-cell:focus {
+    outline: none !important;
+
+}
+
+.css-hng75k-MuiButtonBase-root-MuiCheckbox-root.Mui-checked,
+.css-hng75k-MuiButtonBase-root-MuiCheckbox-root.MuiCheckbox-indeterminate {
+    color: var(--primary-color) !important;
+}
+
+.css-1cid20g-MuiDataGrid-root .MuiDataGrid-cell {
+    display: flex !important;
+    align-items: center !important;
+}
+
+.even-row {
+    background-color: #FBFBFB;
+}
+
+.even-row :hover {
+    background-color: #F5F5F5 !important;
+}
+
+.even-row.MuiDataGrid-row.Mui-selected {
+    background-color: #FBFBFB !important;
+}
+
+.css-1cid20g-MuiDataGrid-root .MuiDataGrid-row {
+    --rowBorderColor: none !important;
+}
+
+.MuiDataGrid-columnHeaders.css-1gtv474-MuiDataGrid-columnHeaders {
+    border-top: 1px solid #EFEFEF;
+}
+
+.css-18l11qw {
+    border-top: 1px solid #EFEFEF !important;
+}
+
+.css-1cid20g-MuiDataGrid-root .MuiDataGrid-withBorderColor {
+    border-color: #EFEFEF !important;
+}
+
+.table-container .input-group {
+    position: relative;
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    width: 100%;
+    flex-direction: row-reverse;
+    padding-top: 15px;
+    padding-right: 20px;
+}
+
+.table-container .search-input {
+    width: 261px !important;
+    height: 30px !important;
+    border: none !important;
+    border-radius: none !important;
+    background-color: var(--body-bg);
+    padding: 0 15px !important;
+    border-bottom: 1px solid var(--Gray-Line) !important;
+    font-family: var(--font-family);
+    font-size: 14px;
+    font-weight: 300;
+}
+
+.table-container .search-input::placeholder {
+    color: var(--Gray-Subtitle);
+
+}
+.MuiMenuItem-root.Mui-selected {
+    
+    color: var(--primary-color) !important;          
+  }
+
+.table-container .input-group-text {
+    height: 30px !important;
+    border: none !important;
+    border-radius: 0 !important;
+    margin-top: 5px;
+    padding-top: 5px !important;
+    border-bottom: 1px solid var(--Gray-Line) !important;
+    margin: 0;
+}
+
+.table-container {
+    border: none !important;
+    background-color: var(--body-bg);
+    height: 3.438rem !important;
+}
+
+.MuiToolbar-root {
+    display: flex;
+    justify-content: space-between;
+    /* Distribute space between the elements */
+    align-items: center;
+    padding: 0;
+    /* Optional: Remove padding if needed */
+}
+
+.MuiTablePagination-spacer {
+    display: none;
+    /* Ensure the spacer element does not push the items */
+}
+
+.MuiTablePagination-selectLabel,
+.MuiTablePagination-select {
+    margin-right: 10px;
+    /* Adjust margin if needed */
+}
+
+.MuiTablePagination-displayedRows {
+    margin-left: auto;
+    /* Push the displayed rows to the right */
+}
+
+.MuiTablePagination-actions {
+    margin-left: auto;
+    /* Push the pagination actions (buttons) to the right */
+}
+
+.MuiToolbar-root.MuiToolbar-gutters.MuiToolbar-regular.MuiTablePagination-toolbar.css-1gak8h1-MuiToolbar-root-MuiTablePagination-toolbar{
+    justify-content: center !important;
+    display: flex !important;
+    align-items: baseline !important;
+    margin-top: 6px !important;
+
+}
+.css-mmygx2-MuiSelect-select-MuiInputBase-input.css-mmygx2-MuiSelect-select-MuiInputBase-input.css-mmygx2-MuiSelect-select-MuiInputBase-input{
+    margin-left: -12px;
+    border: 1px solid var(--gray-input-field-outline) !important;
+    border-radius: 5px;
+    padding-left: 5px !important;
+    padding: 0;
+    color: var(--Gray-Subtitle);
+}
+.MuiPaper-root.MuiPaper-elevation.MuiPaper-rounded.MuiPaper-elevation8.MuiPopover-paper.MuiMenu-paper.css-1tktgsa-MuiPaper-root-MuiPopover-paper-MuiMenu-paper{
+    min-width: 50px !important ;
+
+
+}
+.css-wlsqrd-MuiButtonBase-root-MuiMenuItem-root-MuiTablePagination-menuItem{
+    padding: 6px 13px !important;
+}
+.css-w76bbz-MuiSelect-select-MuiInputBase-input-MuiOutlinedInput-input.css-w76bbz-MuiSelect-select-MuiInputBase-input-MuiOutlinedInput-input.css-w76bbz-MuiSelect-select-MuiInputBase-input-MuiOutlinedInput-input{
+    width: 42px;
+    padding: 0 7px !important;
+    margin-left: 5px;
+}
+
+.css-1ll44ll-MuiOutlinedInput-notchedOutline:focus{
+    border: none !important;
+    outline: none  !important;
+}
+.css-d551zc-MuiSvgIcon-root-MuiSelect-icon:focus{
+    outline: none !important;
+    border: none !important;
+}
+.subscription-status{
+    border: none !important;
+    font-size: 14px !important;
+    font-weight: 400;
+    color: var(--Gray-Subtitle) !important;
+
+}
+.subscription-status-form:focus{
+    border: none !important;
+}
+Select:focus{
+    border: none !important;
+    outline: none !important;
+}
+MenuItem{
+    font-size: 14px;
+}
+.dropdown-button{
+    text-transform: "none" !important;
+color: var(--Gray-Subtitle) !important;
+font-family: var(--font-family) !important;
+font-size: var(--font-size-14px) !important;
+font-weight: 400 ;
+}
+MuiButtonBase-root MuiMenuItem-root MuiMenuItem-gutters MuiMenuItem-root MuiMenuItem-gutters css-1rju2q6-MuiButtonBase-root-MuiMenuItem-root.Mui-selected {
+    
+    color: var(--primary-color) !important;          
+  }
+
+.Mui-selected .css-r3djoj-MuiTouchRipple-root{
+    color: var(--primary-color);
+}
+.css-1uent87-MuiButtonBase-root-MuiButton-root{
+  padding: 0px !important;
+}
+.css-1uent87-MuiButtonBase-root-MuiButton-root:hover{
+    background-color: var(--body-bg) !important;
+}
+.css-hng75k-MuiButtonBase-root-MuiCheckbox-root{
+    color:#D9D9D9 !important;
+    
+}
+.css-ptw7dq-MuiDataGrid-selectedRowCount{
+    display: none !important;
+}
+.css-1cid20g-MuiDataGrid-root .MuiDataGrid-columnHeader:focus-within, .css-1cid20g-MuiDataGrid-root .MuiDataGrid-cell:focus-within{
+outline: none !important;
+border: none !important;
+}
+
+.css-15lx25q-MuiDataGrid-footerContainer{
+    display: none !important;
+}
+.pagination{
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--body-bg);
+    border-top: 1px solid var(--Gray-Background);
+height: 64px;
+    align-items: center;
+}
+.css-188y7zq-MuiButtonBase-root-MuiPaginationItem-root{
+    background-color: var(--body-bg) !important; 
+    border: none !important;
+    color: var(--Gray-Alternate-For-Back) !important;
+}
+
+
+.Mui-selected.MuiPaginationItem-page.css-188y7zq-MuiButtonBase-root-MuiPaginationItem-root{
+ background-color: var(--primary-color) !important; 
+ color: var(--body-bg) !important;
+ border-radius: 2px !important;
+
+}
+
+.css-1xra8g6-MuiPagination-root{
+padding-right: 20px;
+
+}
+.MuiPaginationItem-root.MuiPaginationItem-previousNext[aria-label="Go to previous page"]::after {
+    content: "Pre";
+    padding-left: 6px;
+
+  }
+  
+  .MuiPaginationItem-root.MuiPaginationItem-previousNext[aria-label="Go to next page"]::before {
+    content: "Nex";
+    padding-right: 6px;
+  }
+  
+
+  .css-sc8y68-MuiInputBase-root-MuiOutlinedInput-root-MuiSelect-root{
+    border: none !important;
+    outline: none !important;
+    padding-left: 20px !important;
+  }
+  .Items_per_page.MuiSelect-root.css-sc8y68-MuiInputBase-root-MuiOutlinedInput-root-MuiSelect-root::before{
+    content: "Items per page"; 
+    font-family: var(--font-family);
+    font-size: 14px;
+    color: var(--Gray-Alternate-For-Back);
+    font-weight: 400;
+ 
+  }
+  .css-1ll44ll-MuiOutlinedInput-notchedOutline{
+    border-style: none !important;
+  }
+
+  
+  .css-w76bbz-MuiSelect-select-MuiInputBase-input-MuiOutlinedInput-input{
+    border: 1px solid  var(--gray-input-field-outline)!important; 
+    height: 20px !important;
+  }
+
+.Items_per_page.Mui-focused {
+    outline: none !important;
+    box-shadow: none !important;
+  }
+  
+
+  .Items_per_page.Mui-focused .MuiOutlinedInput-notchedOutline {
+    border-color: transparent !important;
+  }
+
+  .Items_per_page.Mui-focused .MuiSelect-select {
+    background-color: transparent !important;
+  }
+  
+  .custom-select-dropdown {
+    width: 20px !important; 
+    max-height: 250px;
+    margin-left: 135px ;
+  }
+  .css-1rju2q6-MuiButtonBase-root-MuiMenuItem-root.Mui-selected{
+    color: var(--primary-color) !important;
+  }
+
+  .MuiDataGrid-cell--textLeft{
+    padding-left: 20px !important;
+  }
+.MuiDataGrid-columnHeader--sortable.MuiDataGrid-withBorderColor{
+   padding-left: 20px !important;
+}
+
+
+.MuiDataGrid-filler.css-xv98vr{
+height: 0px;
+    --rowBorderColor: none !important;
+}
+
+.custom-tooltip {
+  background-color: #333 !important;
+  color: #fff !important;
+  max-width: 25px;
+  border-radius: 0 !important;
+  height: 25px !important;
+  font-family: var(--font-family);
+  font-size: 10px !important;
+  font-weight: 500;
+  top: 10px;
+}
+
+
+
+
+

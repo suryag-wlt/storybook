@@ -1,0 +1,67 @@
+.input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: max-content;
+}
+
+.input-wrapper.suffix .form-control {
+  padding-right: 45px !important;
+}
+
+.input-wrapper.prefix .form-control {
+  padding-left: 48px !important;
+}
+
+
+.input-icon {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  height: 100%;
+  color: #979797;
+
+}
+
+.input-icon.prefix {
+  left: 0;
+  padding-left: 12px;
+}
+
+.prefix-icon::after {
+  content: "";
+  position: absolute;
+  right: -6px;
+  width: 1px;
+  height: 60%;
+  background-color: #d9d9d9;
+}
+
+.input-icon.suffix {
+  position: absolute;
+  right: 0;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  padding-right: 12px;
+}
+
+.suffix-icon::before {
+  content: "";
+  position: absolute;
+  left: -6px;
+  width: 1px;
+  height: 60%;
+  background-color: #d9d9d9;
+}
+
+.prefix-text,
+.suffix-text {
+  font-size: 14px;
+  font-family: var(--font-family);
+}
+
+
+.form-control:disabled {
+  background-color: var(--Gray-Background) !important;
+}

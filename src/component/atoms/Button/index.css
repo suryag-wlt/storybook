@@ -1,0 +1,165 @@
+:root {
+    --body-bg: #ffffff;
+    --Neutral-Color-White: #ffffff;
+    --primary-color: #eba928;
+    --gray-input-field-outline: #d9d9d9;
+    --multi-image-upload-text-color: #396CE8;
+    --Neutral-Color-Black: #1d1d1d;
+    --Gray-Subtitle: #b7b7b7;
+    --Gray-Line: #EFEFEF;
+    --Gray-Background: #F9F9F9;
+    --Gray-Alternate-For-Back: #979797;
+    --Primary-Color-Deactive-Color: #f3cb7e;
+    --drop-image-upload-bg-color: #F6F6F6;
+    --search-bar-bg-color: #FBFBFB;
+   --font-family: 'Readex Pro', sans-serif;
+}
+
+
+.my-button {
+    font-family: 'Segoe UI', sans-serif;
+    font-weight: 600;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    height: 38px;
+}
+
+.my-button--small {
+    padding: 6px 12px;
+    font-size: 12px;
+}
+.my-button--medium {
+    padding: 6px 12px;
+    font-size: 14px;
+}
+.my-button--large {
+    font-size: 16px;
+}
+.my-button--primary {
+    background-color: var(--primary-color);
+    color: var(--body-bg);
+}
+
+.my-button--secondary {
+    background-color: white;
+    color: #1e90ff;
+    border: 1px solid #1e90ff;
+}
+
+.create-offer-button {
+    background-color: var(--primary-color) !important;
+    color: var(--body-bg) !important;
+    border: none !important;
+    font-family: var(--font-family) !important;
+    font-weight: 400 !important;
+    font-size: 14px !important;
+    height: 38px;
+
+}
+
+.send_coupon {
+    background-color: var(--Primary-Color-Deactive-Color) !important;
+    color: var(--body-bg) !important;
+    border: none !important;
+    font-family: var(--font-family) !important;
+    font-weight: 400 !important;
+    font-size: 14px !important;
+    height: 38px;
+
+}
+
+.save-button {
+    background-color: var(--primary-color) !important;
+    color: var(--body-bg) !important;
+    border: none !important;
+    font-family: var(--font-family) !important;
+    font-weight: 400 !important;
+    font-size: 14px !important;
+    height: 38px;
+
+}
+
+.cancel-button {
+    background-color: var(--body-bg) !important;
+    color: var(--Gray-Subtitle) !important;
+    border: 1px solid var(--gray-input-field-outline) !important;
+    font-family: var(--font-family) !important;
+    font-weight: 400 !important;
+    font-size: 14px !important;
+    height: 38px;
+
+}
+
+.send-icon {
+    background-color: var(--primary-color) !important;
+    color: var(--body-bg) !important;
+    border: none !important;
+    font-family: var(--font-family) !important;
+    font-weight: 400 !important;
+    font-size: 14px !important;
+    height: 38px;
+
+    justify-content: center;
+    display: inline-grid;
+}
+
+.edit-icon {
+    background-color: var(--primary-color) !important;
+    color: var(--body-bg) !important;
+    border: none !important;
+    font-family: var(--font-family) !important;
+    font-weight: 400 !important;
+    font-size: 14px !important;
+    height: 28px;
+    border-radius: 50%;
+    justify-content: center;
+    display: inline-grid;
+    padding: 3px;
+    margin-top: 5px;
+}
+
+.edit-icon-text {
+    background-color: var(--body-bg) !important;
+    color: var(--primary-color) !important;
+    border: none !important;
+    font-family: var(--font-family) !important;
+    font-weight: 400 !important;
+    font-size: 14px !important;
+    justify-content: center;
+    gap: 8px;
+    display: flex;
+}
+
+.new-add-branche-badge {
+    background-color: var(--body-bg) !important;
+    color: var(--primary-color) !important;
+    border: 1px solid var(--primary-color) !important;
+    font-family: var(--font-family) !important;
+    font-weight: 400 !important;
+    font-size: 14px !important;
+    height: 38px;
+
+}
+
+.new-add-branche-badge span {
+    background-color: var(--primary-color);
+    border-radius: 50%;
+    color: var(--body-bg);
+    height: 24px;
+    font-family: var(--font-family) !important;
+    font-weight: 400 !important;
+    font-size: 14px !important;
+    padding: 5px;
+}
+
+.ignored-brand-offer {
+    background-color: var(--body-bg) !important;
+    color: var(--primary-color) !important;
+    border: 1px solid var(--primary-color) !important;
+    font-family: var(--font-family) !important;
+    font-weight: 400 !important;
+    font-size: 14px !important;
+    height: 38px;
+
+}

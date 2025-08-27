@@ -1,0 +1,219 @@
+:root {
+  --body-bg: #ffffff;
+  --Neutral-Color-White: #ffffff;
+  --primary-color: #eba928;
+  --gray-input-field-outline: #d9d9d9;
+  --multi-image-upload-text-color: #396CE8;
+  --Neutral-Color-Black: #1d1d1d;
+  --Gray-Subtitle: #b7b7b7;
+  --Gray-Line: #EFEFEF;
+  --Gray-Background: #F9F9F9;
+  --Gray-Alternate-For-Back: #979797;
+  --Primary-Color-Deactive-Color: #f3cb7e;
+  --drop-image-upload-bg-color: #F6F6F6;
+  --search-bar-bg-color: #FBFBFB;
+  --font-family: 'Readex Pro', sans-serif;
+}
+
+.wlt_cutoff_buy input[type="number"]::-webkit-inner-spin-button,
+.wlt_cutoff_buy input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0; 
+}
+
+
+.wlt_cutoff_buy input[type="text"],
+.wlt_cutoff_buy input[type="number"] {
+  height: 44px;
+  padding: 0 0.75rem;
+  font-size: 14px;
+}
+
+.wlt_cutoff_buy #add_row_button {
+  color: var(--primary-color);
+  outline: none;
+  border: none;
+  background-color: var(--body-bg);
+  font-size: 12px;
+  font-weight: 400;
+  padding: 0;
+  margin: 0 !important;
+}
+
+.css-1u9des2-indicatorSeparator {
+  display: none !important;
+}
+
+.css-t3ipsp-control {
+  box-shadow: none !important;
+  border-color: var(--gray-input-field-outline) !important;
+}
+
+.custom-select__control--is-focused:focus {
+  border-color: var(--gray-input-field-outline) !important;
+  box-shadow: none !important;
+}
+
+.css-13cymwt-control {
+  height: 44px;
+}
+
+
+
+.wlt_cutoff_buy .item-new-row {
+  margin-bottom: 0.75rem;
+}
+
+.wlt_cutoff_buy .item_container {
+  padding: 0 10px 0 10px;
+
+}
+
+.wlt_cutoff_buy {
+  border: 1px solid var(--gray-input-field-outline);
+  padding: 1rem 0.875rem 0.75rem !important;
+  border-radius: 4px;
+}
+
+.heroSecton-dropdown {
+  height: 44px;
+  margin-bottom: 0.75rem;
+}
+
+.wlt_cutoff_buy .wlt_cutoff_buy_item_row_delete {
+  background-color: var(--primary-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  width: 40px;
+  height: 44px;
+  padding: 0;
+
+}
+
+.wlt_cutoff_buy .col-9,
+.wlt_cutoff_buy .col-2,
+.wlt_cutoff_buy .col-1 {
+  padding-right: 0.625rem;
+  padding-left: 0.25rem;
+}
+
+.wlt_cutoff_buy .wlt_cutoff_item_row_non_deleteble {
+  background-color: var(--Gray-Subtitle);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  width: 40px;
+  height: 44px;
+  padding: 0;
+}
+
+.form-label {
+  font-family: var(--font-family);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.discount_input_line_control.amount {
+  position: relative;
+}
+
+.discount_input_line_control.amount::after {
+  position: absolute;
+  content: "";
+  width: 1px;
+  background-color: var(--gray-input-field-outline);
+  height: 32px;
+  right: 2px;
+  top: 5px;
+  border-radius: 0 1px;
+}
+
+.discount_input_line_control.amount .input-group-text {
+
+  height: 44px;
+  border-radius: 4px 0 0 4px;
+}
+
+.discount_input_line_control.percentage {
+  position: relative;
+}
+
+.discount_input_line_control.percentage::before {
+  position: absolute;
+  content: "";
+  width: 1px;
+  background-color: var(--gray-input-field-outline);
+  height: 32px;
+  left: 2px;
+  top: 5px;
+  border-radius: 0 1px;
+}
+
+.discount_input_line_control.percentage .input-group-text {
+
+  height: 44px;
+  border-radius: 0 4px 4px 0;
+}
+
+.css-hlgwow {
+  height: 44px !important;
+}
+
+.custom-select__control.css-13cymwt-control {
+  height: 44px !important;
+
+}
+
+.custom-select__control.custom-select__control--is-focused {
+  height: 44px !important;
+
+}
+
+.custom-select__control.custom-select__control--is-disabled {
+  height: 44px !important;
+}
+
+.css-19bb58m {
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.css-hlgwow {
+  font-family: var(--font-family) !important;
+  font-weight: 400;
+}
+
+.css-b62m3t-container {
+  background-color: var(--Primary-Color-Deactive-Color) !important;
+}
+
+.wlt_cutoff_buy .input-group-text {
+  background-color: var(--body-bg) !important;
+}
+
+.custom-select__control.custom-select__control--is-focused:focus {
+  background-color: var(--Primary-Color-Deactive-Color) !important;
+}
+
+.css-b62m3t-container {
+  border-radius: 4px !important;
+}
+
+.css-t3ipsp-control {
+  border-color: none !important;
+  box-shadow: var(--gray-input-field-outline) !important;
+  box-sizing: none !important;
+}
+
+.css-t3ipsp-control:focus {
+  border: none !important;
+}
+
+.css-jb4mxu-control {
+  border-color: var(--gray-input-field-outline) !important;
+  box-shadow: none !important;
+}
+

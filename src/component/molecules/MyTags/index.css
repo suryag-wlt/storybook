@@ -1,0 +1,71 @@
+:root {
+  --body-bg: #ffffff;
+  --Neutral-Color-White: #ffffff;
+  --primary-color: #eba928;
+  --gray-input-field-outline: #d9d9d9;
+  --multi-image-upload-text-color: #396CE8;
+  --Neutral-Color-Black: #1d1d1d;
+  --Gray-Subtitle: #b7b7b7;
+  --Gray-Line: #EFEFEF;
+  --Gray-Background: #F9F9F9;
+  --Gray-Alternate-For-Back: #979797;
+  --Primary-Color-Deactive-Color: #f3cb7e;
+  --drop-image-upload-bg-color: #F6F6F6;
+  --search-bar-bg-color: #FBFBFB;
+  --font-family: 'Readex Pro', sans-serif;
+}
+
+.wlt-cutoff-tag-input .tag-container {
+  display: flex;
+  flex-wrap: wrap;
+  border-radius: 4px;
+  width: 340px;
+  height: auto;
+  gap: 3px;
+  border: 1px solid #ccc;
+align-items: center;
+border-radius: 4px;
+padding: 0;
+
+}
+.tags-input-box{
+  padding-left: 10px;
+}
+.tags-input-box::placeholder {
+  color: var(--Gray-Subtitle) !important;
+
+}
+
+.wlt-cutoff-tag-input .tag {
+  background-color: var(--Gray-Line);
+  color: var(--Neutral-Color-Black);
+  padding: 5px 10px;
+  margin: 5px;
+  border-radius: 26px;
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.wlt-cutoff-tag-input .tag .remove-tag {
+  margin-left: 8px;
+  cursor: pointer;
+}
+
+.wlt-cutoff-tag-input #tagInput {
+  border: none;
+  outline: none;
+  flex: 1;
+  min-width: 100px;
+  font-size: 14px;
+  padding-left: 10px;
+
+}
+
+.tag-container input .tags-input-bax {
+  border: none !important;
+  padding-left: 10px !important;
+  outline: none !important;
+  color: var(--gray-input-field-outline);
+}

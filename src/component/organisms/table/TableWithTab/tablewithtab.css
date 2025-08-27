@@ -1,0 +1,976 @@
+:root {
+    /* colors */
+
+    --body-bg: #ffffff;
+    --Neutral-Color-White: #ffffff;
+    --primary-color: #eba928;
+    --gray-input-field-outline: #d9d9d9;
+    --multi-image-upload-text-color: #396CE8;
+    --Neutral-Color-Black: #1d1d1d;
+    --Gray-Subtitle: #b7b7b7;
+    --Gray-Line: #EFEFEF;
+    --Gray-Background: #F9F9F9;
+    --Gray-Alternate-For-Back: #979797;
+    --Primary-Color-Deactive-Color: #f3cb7e;
+    --drop-image-upload-bg-color: #F6F6F6;
+    --search-bar-bg-color: #FBFBFB;
+    --Gray-Alternate-For-Back: #979797;
+    --Primary-Color-Background: #FEF9EE;
+    --font-size-14px: 14px;
+    --font-size-16px: 16px;
+
+    --font-family: "Readex Pro", sans-serif;
+}
+
+.MuiDataGrid-root.MuiDataGrid-root--densityStandard.MuiDataGrid-withBorderColor.MuiDataGridVariables-3851315942.css-1cid20g-MuiDataGrid-root {
+    border: none !important;
+}
+
+.MuiDataGrid-root.MuiDataGrid-root--densityStandard.MuiDataGrid-withBorderColor.MuiDataGridVariables-3851315942.css-1svxjj-MuiDataGrid-root {
+    border: none !important;
+
+}
+
+.css-1gqmilo-MuiDataGrid-columnHeaderTitle {
+    font-family: var(--font-family);
+    font-size: var(--font-size-14px);
+    font-weight: 400;
+}
+
+.MuiDataGrid-columnHeader.MuiDataGrid-columnHeader--sortable.MuiDataGrid-columnHeader--sorted.MuiDataGrid-withBorderColor {
+    border-top: 1px solid var(--border-color) !important;
+
+}
+
+.MuiSvgIcon-root.MuiSvgIcon-fontSizeMedium.MuiDataGrid-iconSeparator.css-1umw9bq-MuiSvgIcon-root {
+    display: none !important;
+}
+
+.MuiDataGrid-iconButtonContainer.css-ltf0zy-MuiDataGrid-iconButtonContainer {
+    display: none !important;
+}
+
+.MuiDataGrid-menuIcon {
+    display: none !important;
+}
+
+.MuiDataGrid-row {
+    font-family: var(--font-family);
+    font-size: var(--font-size-14px);
+    font-weight: 400;
+}
+
+.MuiDataGrid-row:hover {
+    background-color: #F5F5F5 !important;
+}
+
+.Mui-selected {
+    background-color: var(--body-bg) !important;
+}
+
+.css-1cid20g-MuiDataGrid-root .MuiDataGrid-columnHeaderTitleContainer:focus {
+    outline: none !important;
+
+}
+
+.MuiDataGrid-columnHeader {
+    outline: none !important;
+    color: var(--Gray-Subtitle);
+}
+
+.MuiDataGrid-cell:focus {
+    outline: none !important;
+
+}
+
+.css-hng75k-MuiButtonBase-root-MuiCheckbox-root.Mui-checked,
+.css-hng75k-MuiButtonBase-root-MuiCheckbox-root.MuiCheckbox-indeterminate {
+    color: var(--primary-color) !important;
+}
+
+.css-1cid20g-MuiDataGrid-root .MuiDataGrid-cell {
+    display: flex !important;
+    align-items: center !important;
+}
+
+.even-row {
+    background-color: #FBFBFB;
+}
+
+.even-row :hover {
+    background-color: #F5F5F5 !important;
+}
+
+.even-row.MuiDataGrid-row.Mui-selected {
+    background-color: #FBFBFB !important;
+}
+
+.css-1cid20g-MuiDataGrid-root .MuiDataGrid-row {
+    --rowBorderColor: none !important;
+}
+
+.MuiDataGrid-columnHeaders.css-1gtv474-MuiDataGrid-columnHeaders {
+    border-top: 1px solid #EFEFEF;
+}
+
+.css-18l11qw {
+    border-top: 1px solid #EFEFEF !important;
+}
+
+.css-1cid20g-MuiDataGrid-root .MuiDataGrid-withBorderColor {
+    border-color: #EFEFEF !important;
+}
+
+.table-container.table_with_tab .input-group {
+    position: relative;
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    flex-direction: row;
+    padding-top: 15px;
+    padding-right: 20px;
+    width: 25% !important;
+}
+
+.table-container.table_with_taba .search-input {
+    width: 261px !important;
+    height: 30px !important;
+    border: none !important;
+    border-radius: none !important;
+    background-color: var(--body-bg);
+    padding: 0 15px !important;
+    border-bottom: 1px solid var(--Gray-Line) !important;
+    font-family: var(--font-family);
+    font-size: 14px;
+    font-weight: 300;
+}
+
+.table-container.table_with_taba .header-link {
+    align-items: center !important;
+}
+
+.table-container .search-input::placeholder {
+    color: var(--Gray-Subtitle);
+
+}
+
+.MuiMenuItem-root.Mui-selected {
+    color: var(--primary-color) !important;
+}
+.table-item{
+    text-decoration: none !important;
+}
+.tab-link{
+    background-color: var(--body-bg);
+    color: var(--Gray-Subtitle);
+}
+
+
+.table-container {
+    border: none !important;
+    background-color: var(--body-bg);
+    height: 3.438rem !important;
+}
+
+.MuiToolbar-root {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0;
+
+}
+
+.MuiTablePagination-spacer {
+    display: none;
+
+}
+
+.MuiTablePagination-selectLabel,
+.MuiTablePagination-select {
+    margin-right: 10px;
+}
+
+.MuiTablePagination-displayedRows {
+    margin-left: auto;
+}
+
+.MuiTablePagination-actions {
+    margin-left: auto;
+}
+
+.MuiToolbar-root.MuiToolbar-gutters.MuiToolbar-regular.MuiTablePagination-toolbar.css-1gak8h1-MuiToolbar-root-MuiTablePagination-toolbar {
+    justify-content: center !important;
+    display: flex !important;
+    align-items: baseline !important;
+    margin-top: 6px !important;
+}
+
+.css-mmygx2-MuiSelect-select-MuiInputBase-input.css-mmygx2-MuiSelect-select-MuiInputBase-input.css-mmygx2-MuiSelect-select-MuiInputBase-input {
+    margin-left: -12px;
+    border: 1px solid var(--gray-input-field-outline) !important;
+    border-radius: 5px;
+    padding-left: 5px !important;
+    padding: 0;
+    color: var(--Gray-Subtitle);
+}
+
+.MuiPaper-root.MuiPaper-elevation.MuiPaper-rounded.MuiPaper-elevation8.MuiPopover-paper.MuiMenu-paper.css-1tktgsa-MuiPaper-root-MuiPopover-paper-MuiMenu-paper {
+    min-width: 50px !important;
+
+
+}
+
+.css-wlsqrd-MuiButtonBase-root-MuiMenuItem-root-MuiTablePagination-menuItem {
+    padding: 6px 13px !important;
+}
+
+.css-w76bbz-MuiSelect-select-MuiInputBase-input-MuiOutlinedInput-input.css-w76bbz-MuiSelect-select-MuiInputBase-input-MuiOutlinedInput-input.css-w76bbz-MuiSelect-select-MuiInputBase-input-MuiOutlinedInput-input {
+    width: 42px;
+    padding: 0 7px !important;
+    margin-left: 5px;
+}
+
+.css-1ll44ll-MuiOutlinedInput-notchedOutline:focus {
+    border: none !important;
+    outline: none !important;
+}
+
+.css-d551zc-MuiSvgIcon-root-MuiSelect-icon:focus {
+    outline: none !important;
+    border: none !important;
+}
+
+.subscription-status {
+    border: none !important;
+    font-size: 14px !important;
+    font-weight: 400;
+    color: var(--Gray-Subtitle) !important;
+
+}
+
+.subscription-status-form:focus {
+    border: none !important;
+}
+
+Select:focus {
+    border: none !important;
+    outline: none !important;
+}
+
+MenuItem {
+    font-size: 14px;
+}
+
+.dropdown-button {
+    text-transform: "none" !important;
+    color: var(--Gray-Subtitle) !important;
+    font-family: var(--font-family) !important;
+    font-size: var(--font-size-14px) !important;
+    font-weight: 400;
+}
+
+MuiButtonBase-root MuiMenuItem-root MuiMenuItem-gutters MuiMenuItem-root MuiMenuItem-gutters css-1rju2q6-MuiButtonBase-root-MuiMenuItem-root.Mui-selected {
+
+    color: var(--primary-color) !important;
+}
+
+.Mui-selected .css-r3djoj-MuiTouchRipple-root {
+    color: var(--primary-color);
+}
+
+.css-1uent87-MuiButtonBase-root-MuiButton-root:hover {
+    background-color: var(--body-bg) !important;
+}
+
+.css-hng75k-MuiButtonBase-root-MuiCheckbox-root {
+    color: #D9D9D9 !important;
+
+}
+
+.css-ptw7dq-MuiDataGrid-selectedRowCount {
+    display: none !important;
+}
+
+.css-1cid20g-MuiDataGrid-root .MuiDataGrid-columnHeader:focus-within,
+.css-1cid20g-MuiDataGrid-root .MuiDataGrid-cell:focus-within {
+    outline: none !important;
+    border: none !important;
+}
+
+.css-15lx25q-MuiDataGrid-footerContainer {
+    display: none !important;
+}
+
+.pagination {
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--body-bg);
+    border-top: 1px solid var(--Gray-Background);
+    height: 64px;
+    align-items: center;
+}
+
+.css-188y7zq-MuiButtonBase-root-MuiPaginationItem-root {
+    background-color: var(--body-bg) !important;
+    border: none !important;
+    color: var(--Gray-Alternate-For-Back) !important;
+}
+
+
+.Mui-selected.MuiPaginationItem-page.css-188y7zq-MuiButtonBase-root-MuiPaginationItem-root {
+    background-color: var(--primary-color) !important;
+    color: var(--body-bg) !important;
+    border-radius: 2px !important;
+
+}
+
+.css-1xra8g6-MuiPagination-root {
+    padding-right: 20px;
+
+}
+
+.MuiPaginationItem-root.MuiPaginationItem-previousNext[aria-label="Go to previous page"]::after {
+    content: "Pre";
+    padding-left: 6px;
+
+}
+
+.MuiPaginationItem-root.MuiPaginationItem-previousNext[aria-label="Go to next page"]::before {
+    content: "Nex";
+    padding-right: 6px;
+}
+
+
+.css-sc8y68-MuiInputBase-root-MuiOutlinedInput-root-MuiSelect-root {
+    border: none !important;
+    outline: none !important;
+    padding-left: 20px !important;
+}
+
+.Items_per_page.MuiSelect-root.css-sc8y68-MuiInputBase-root-MuiOutlinedInput-root-MuiSelect-root::before {
+    content: "Items per page";
+    font-family: var(--font-family);
+    font-size: 14px;
+    color: var(--Gray-Alternate-For-Back);
+    font-weight: 400;
+
+}
+
+.css-1ll44ll-MuiOutlinedInput-notchedOutline {
+    border-style: none !important;
+}
+
+
+.css-w76bbz-MuiSelect-select-MuiInputBase-input-MuiOutlinedInput-input {
+    border: 1px solid var(--gray-input-field-outline) !important;
+    height: 20px !important;
+}
+
+.Items_per_page.Mui-focused {
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+
+.Items_per_page.Mui-focused .MuiOutlinedInput-notchedOutline {
+    border-color: transparent !important;
+}
+
+.Items_per_page.Mui-focused .MuiSelect-select {
+    background-color: transparent !important;
+}
+
+.custom-select-dropdown {
+    width: 20px !important;
+    max-height: 250px;
+    margin-left: 135px;
+}
+
+.css-1rju2q6-MuiButtonBase-root-MuiMenuItem-root.Mui-selected {
+    color: var(--primary-color) !important;
+}
+
+
+
+.custom-tooltip-chat,
+.custom-tooltip-view,
+.custom-tooltip-edit,
+.custom-tooltip-delete {
+    background-color: #333 !important;
+    color: #fff !important;
+    border-radius: 0 !important;
+    height: 25px !important;
+    font-family: var(--font-family);
+    font-size: 10px !important;
+    font-weight: 500;
+    top: 10px;
+}
+
+.tab-link {
+  background: none;
+  border: none;
+  font-weight: 600;
+  color: var(--Gray-Subtitle);
+  padding: 10px;
+  font-size: 14px ;
+  font-family: var(--font-family);
+  font-weight: 400;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+}
+
+.tab-link.active {
+    color:var(--primary-color);
+    padding-bottom:22px;
+    border-bottom: 2px solid var(--primary-color);
+    position: relative;
+}
+
+.search-input {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-right: none;
+}
+
+.icon {
+  padding: 0 5px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+
+
+
+/* const allRows: User[] = [
+  {
+    id: 1,
+    s_no: 1,
+    user_name: "Anjali_Rao",
+    avatarUrl: "/asset/img/meera.png",
+    review: "Service was quick and the staff was courteous.",
+    rating: "4.5",
+    posted_on: "20th Feb 2025",
+  },
+  {
+    id: 2,
+    s_no: 2,
+    user_name: "Rohit_Singh",
+    avatarUrl: "/asset/img/arun.png",
+    review: "Average experience, expected better service.",
+    rating: "3.0",
+    posted_on: "12th Mar 2024",
+  },
+  {
+    id: 3,
+    s_no: 3,
+    user_name: "Meera_Patil",
+    avatarUrl: "/asset/img/meera.png",
+    review: "Fantastic support team and reliable service!",
+    rating: "5.0",
+    posted_on: "25th Dec 2023",
+  },
+  {
+    id: 4,
+    s_no: 4,
+    user_name: "Vikram_Naidu",
+    avatarUrl: "/asset/img/arun.png",
+    review: "Not satisfied with the turnaround time.",
+    rating: "2.0",
+    posted_on: "8th Nov 2023",
+  },
+  {
+    id: 5,
+    s_no: 5,
+    user_name: "Shruti_Verma",
+    avatarUrl: "/asset/img/meera.png",
+    review: "Very efficient and helpful customer service.",
+    rating: "4.8",
+    posted_on: "14th Sep 2023",
+  },
+  {
+    id: 6,
+    s_no: 6,
+    user_name: "Yash_Menon",
+    avatarUrl: "/asset/img/arun.png",
+    review: "Had to wait a lot, not happy.",
+    rating: "1.5",
+    posted_on: "20th Jun 2023",
+  },
+  {
+    id: 7,
+    s_no: 7,
+    user_name: "Divya_Kapoor",
+    avatarUrl: "/asset/img/meera.png",
+    review: "Smooth experience and friendly staff.",
+    rating: "4.2",
+    posted_on: "9th Feb 2023",
+  },
+  {
+    id: 8,
+    s_no: 8,
+    user_name: "Nikhil_Shah",
+    avatarUrl: "/asset/img/arun.png",
+    review: "Would not recommend, had issues with billing.",
+    rating: "2.2",
+    posted_on: "27th Sep 2022",
+  },
+  {
+    id: 9,
+    s_no: 9,
+    user_name: "Priya_Mohan",
+    avatarUrl: "/asset/img/meera.png",
+    review: "Responsive team and clear communication.",
+    rating: "4.7",
+    posted_on: "5th May 2022",
+  },
+  {
+    id: 10,
+    s_no: 10,
+    user_name: "Karan_Joseph",
+    avatarUrl: "/asset/img/arun.png",
+    review: "Okayish experience. Can improve a lot.",
+    rating: "3.1",
+    posted_on: "22nd Aug 2021",
+  },
+  {
+    id: 11,
+    s_no: 11,
+    user_name: "Sanya_Malik",
+    avatarUrl: "/asset/img/meera.png",
+    review: "Loved how quickly the problem was solved.",
+    rating: "4.9",
+    posted_on: "18th Mar 2021",
+  },
+  {
+    id: 12,
+    s_no: 12,
+    user_name: "Amit_Tyagi",
+    avatarUrl: "/asset/img/arun.png",
+    review: "Delayed responses and no follow-up.",
+    rating: "2.0",
+    posted_on: "1st Jan 2020",
+  },
+  {
+    id: 13,
+    s_no: 13,
+    user_name: "Neha_Sharma",
+    avatarUrl: "/asset/img/meera.png",
+    review: "Excellent and prompt service every time.",
+    rating: "5.0",
+    posted_on: "6th Jul 2019",
+  },
+  {
+    id: 14,
+    s_no: 14,
+    user_name: "Tarun_Gupta",
+    avatarUrl: "/asset/img/arun.png",
+    review: "Not up to the mark. Disappointed.",
+    rating: "1.8",
+    posted_on: "30th Sep 2018",
+  },
+  {
+    id: 15,
+    s_no: 15,
+    user_name: "Pooja_Agrawal",
+    avatarUrl: "/asset/img/meera.png",
+    review: "The app is user-friendly and reliable.",
+    rating: "4.3",
+    posted_on: "10th Oct 2017",
+  },
+  {
+    id: 16,
+    s_no: 16,
+    user_name: "Manoj_Krishnan",
+    avatarUrl: "/asset/img/arun.png",
+    review: "Long wait times and no updates.",
+    rating: "2.3",
+    posted_on: "28th May 2017",
+  },
+  {
+    id: 17,
+    s_no: 17,
+    user_name: "Ritika_Bajaj",
+    avatarUrl: "/asset/img/meera.png",
+    review: "Happy with the service overall.",
+    rating: "4.1",
+    posted_on: "7th Dec 2016",
+  },
+  {
+    id: 18,
+    s_no: 18,
+    user_name: "Deepak_Rathi",
+    avatarUrl: "/asset/img/arun.png",
+    review: "Miscommunication led to inconvenience.",
+    rating: "2.7",
+    posted_on: "19th Oct 2016",
+  },
+  {
+    id: 19,
+    s_no: 19,
+    user_name: "Sneha_Jain",
+    avatarUrl: "/asset/img/meera.png",
+    review: "Best support I've received in a while.",
+    rating: "4.6",
+    posted_on: "13th Aug 2016",
+  },
+  {
+    id: 20,
+    s_no: 20,
+    user_name: "Rajesh_Das",
+    avatarUrl: "/asset/img/arun.png",
+    review: "App crashed frequently. Needs fixing.",
+    rating: "1.9",
+    posted_on: "2nd Jun 2016",
+  },
+]; */
+
+/* import React, { useState } from "react";
+import "./TableLatestOldest.css";
+import { DataGrid, GridColDef } from "@mui/x-data-grid";
+import {
+  Avatar,
+  IconButton,
+  MenuItem,
+  Pagination,
+  Select,
+  Tooltip,
+} from "@mui/material";
+import KeyboardArrowDownIcon from "@mui/icons-material/KeyboardArrowDown";
+import KeyboardArrowUpIcon from "@mui/icons-material/KeyboardArrowUp";
+import StarIcon from "@mui/icons-material/Star";
+import StarBorderIcon from "@mui/icons-material/StarBorder";
+import StarHalfIcon from "@mui/icons-material/StarHalf";
+
+interface User {
+  id: number;
+  s_no: number;
+  user_name: string;
+  review: string;
+  rating: string;
+  avatarUrl?: string;
+  posted_on: string;
+  expandedContent?: {
+    avatarUrl?: string;
+    user_name: string;
+    review: string;
+  };
+}
+
+const allRows: User[] = [
+  {
+    id: 1,
+    s_no: 1,
+    user_name: "Arun_Kumar_21",
+    avatarUrl: "/asset/img/arun.png",
+    review:
+      "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy.",
+    rating: "4.0",
+    posted_on: "15th Sep 2025",
+    expandedContent: {
+      user_name: "Zara",
+      avatarUrl: "/asset/img/arun.png",
+      review:
+        "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley.",
+    },
+  },
+  {
+    id: 2,
+    s_no: 2,
+    user_name: "Ravi",
+    avatarUrl: "/asset/img/arun.png",
+    review:
+      "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
+    rating: "2.0",
+    posted_on: "15th Sep 2024",
+    expandedContent: {
+      user_name: "Zara",
+      avatarUrl: "/asset/img/meera.png",
+      review:
+        "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley.",
+    },
+  },
+
+];
+
+function TableLatestOldest() {
+  const [searchText, setSearchText] = useState("");
+  const [activeTab, setActiveTab] = useState<"latest" | "oldest">("latest");
+  const [expandedRowId, setExpandedRowId] = useState<number | null>(null);
+  const [paginationModel, setPaginationModel] = useState({
+    page: 0,
+    pageSize: 10,
+  });
+  const pageSizeOptions = [10, 20, 30, 40, 50];
+
+  const getFilteredRows = (): User[] => {
+    const sorted = [...allRows].sort((a, b) => {
+      const dateA = new Date(a.posted_on.replace(/(\d+)(st|nd|rd|th)/, "$1"));
+      const dateB = new Date(b.posted_on.replace(/(\d+)(st|nd|rd|th)/, "$1"));
+      return activeTab === "latest"
+        ? dateB.getTime() - dateA.getTime()
+        : dateA.getTime() - dateB.getTime();
+    });
+    return sorted.filter((row) =>
+      row.user_name.toLowerCase().includes(searchText.toLowerCase())
+    );
+  };
+
+  const filteredRows = getFilteredRows();
+  const paginatedRows = filteredRows.slice(
+    paginationModel.page * paginationModel.pageSize,
+    paginationModel.page * paginationModel.pageSize + paginationModel.pageSize
+  );
+
+  const processedRows: any[] = [...paginatedRows];
+  if (expandedRowId !== null) {
+    const index = processedRows.findIndex((r) => r.id === expandedRowId);
+    if (index !== -1) {
+      processedRows.splice(index + 1, 0, {
+        id: `expanded-${expandedRowId}`,
+        type: "expanded",
+        parentId: expandedRowId,
+      });
+    }
+  }
+
+  const renderExpandedRowContent = (row: User) => {
+    const expanded = row.expandedContent;
+    if (!expanded) return null;
+
+    return (
+      <div
+        style={{
+          background: "#F1F1F1",
+          padding: "16px",
+          display: "flex",
+          alignItems: "center",
+          borderRadius: 6,
+          width: "100%",
+          gap: 16,
+        }}
+      >
+        <Avatar
+          src={expanded.avatarUrl || ""}
+          sx={{ width: 40, height: 40, fontSize: 14 }}
+        >
+          {expanded.user_name[0]}
+        </Avatar>
+        <div>
+          <div style={{ fontWeight: 600, fontSize: 14 }}>{expanded.user_name}</div>
+          <div style={{ fontSize: 13, color: "#555" }}>{expanded.review}</div>
+        </div>
+        <div style={{ marginLeft: "auto", display: "flex", gap: 8 }}>
+          <IconButton size="small">
+            <span role="img" aria-label="edit">✏️</span>
+          </IconButton>
+          <IconButton size="small">
+            <span role="img" aria-label="delete">🗑️</span>
+          </IconButton>
+        </div>
+      </div>
+    );
+  };
+
+
+  const columns: GridColDef[] = [
+    {
+      field: "expand",
+      headerName: "",
+      width: 50,
+      sortable: false,
+      disableColumnMenu: true,
+      renderCell: (params) => {
+        if (params.row.type === "expanded") return null;
+        const isExpanded = expandedRowId === params.row.id;
+        return (
+          <IconButton
+            onClick={() => setExpandedRowId(isExpanded ? null : params.row.id)}
+            size="small"
+          >
+            {isExpanded ? <KeyboardArrowUpIcon /> : <KeyboardArrowDownIcon />}
+          </IconButton>
+        );
+      },
+    },
+    { field: "s_no", headerName: "S.No", width: 70 },
+    {
+      field: "user_name",
+      headerName: "User Name",
+      width: 170,
+      renderCell: (params) =>
+        params.row.type === "expanded" ? null : (
+          <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
+            <Avatar
+              alt={params.value}
+              src={params.row.avatarUrl}
+              sx={{ width: 30, height: 30 }}
+            />
+            <span>{params.value}</span>
+          </div>
+        ),
+    },
+    {
+      field: "review",
+      headerName: "Review",
+      width: 500,
+      renderCell: (params) => {
+        if (params.row.type === "expanded") {
+          const parentRow = allRows.find((r) => r.id === params.row.parentId);
+          return parentRow ? renderExpandedRowContent(parentRow) : null;
+        }
+        return params.value;
+      },
+    },
+    {
+      field: "rating",
+      headerName: "Rating",
+      width: 190,
+      renderCell: (params) => {
+        if (params.row.type === "expanded") return null;
+        const rating = parseFloat(params.value);
+        const fullStars = Math.floor(rating);
+        const hasHalfStar = rating - fullStars >= 0.5;
+        const totalStars = 5;
+        return (
+          <div style={{ display: "flex", alignItems: "center" }}>
+            <span style={{ margin: "0 8px" }}>{rating.toFixed(1)}</span>
+            {[...Array(fullStars)].map((_, i) => (
+              <StarIcon key={i} style={{ color: "#EBA928" }} />
+            ))}
+            {hasHalfStar && <StarHalfIcon style={{ color: "#EBA928" }} />}
+            {[...Array(totalStars - fullStars - (hasHalfStar ? 1 : 0))].map(
+              (_, i) => (
+                <StarBorderIcon key={i} style={{ color: "#B7B7B7" }} />
+              )
+            )}
+          </div>
+        );
+      },
+    },
+    {
+      field: "posted_on",
+      headerName: "Posted On",
+      width: 160,
+      renderCell: (params) =>
+        params.row.type === "expanded" ? null : params.value,
+    },
+    {
+      field: "action",
+      headerName: "Action",
+      width: 150,
+      sortable: false,
+      renderCell: (params) =>
+        params.row.type === "expanded" ? null : (
+          <div className="flex justify-center row">
+            <Tooltip title="Chat" arrow placement="top">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M3 20V4L22 12L3 20ZM5 17L16.85 12L5 7V10.5L11 12L5 13.5V17Z"
+                  fill="#979797"
+                />
+              </svg>
+            </Tooltip>
+            <Tooltip title="View" arrow placement="top">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M5 21V4H14L14.4 6H20V16H13L12.6 14H7V21H5ZM14.65 14H18V8H12.75L12.35 6H7V12H14.25L14.65 14Z"
+                  fill="#979797"
+                />
+              </svg>
+            </Tooltip>
+          </div>
+        ),
+    },
+  ];
+
+  return (
+    <div className="container-fluid" style={{ backgroundColor: "#EFEFEF" }}>
+      <div className="container">
+        <label className="mb-2">Table With Tab</label>
+        <div className="table-container table_with_tab d-flex">
+          <div className="col-9 header_link">
+            <div className="d-flex gap-4 tab-nav">
+              <button
+                className={`tab-link ${activeTab === "latest" ? "active" : ""}`}
+                onClick={() => {
+                  setActiveTab("latest");
+                  setPaginationModel({ ...paginationModel, page: 0 });
+                }}
+              >
+                Latest
+              </button>
+              <button
+                className={`tab-link ${activeTab === "oldest" ? "active" : ""}`}
+                onClick={() => {
+                  setActiveTab("oldest");
+                  setPaginationModel({ ...paginationModel, page: 0 });
+                }}
+              >
+                Oldest
+              </button>
+            </div>
+          </div>
+          <div className="col-3 input-group">
+            <input
+              type="text"
+              className="border-0 rounded-0 search-input"
+              placeholder="Search"
+              value={searchText}
+              onChange={(e) => {
+                setSearchText(e.target.value);
+                setPaginationModel({ ...paginationModel, page: 0 });
+              }}
+            />
+            <span className="input-group-text">🔍</span>
+          </div>
+        </div>
+        <div style={{ position: "relative" }}>
+          <DataGrid
+            rows={processedRows}
+            columns={columns}
+            hideFooter
+            disableColumnSelector
+            disableColumnSorting
+            disableRowSelectionOnClick
+            getRowId={(row) => row.id}
+            getRowHeight={(params) =>
+              params.model.type === "expanded" ? 120 : null
+            }
+          />
+        </div>
+        <div className="pagination d-flex justify-content-between align-items-center">
+          <Select
+            className="Items_per_page"
+            value={paginationModel.pageSize}
+            onChange={(e) =>
+              setPaginationModel({ pageSize: Number(e.target.value), page: 0 })
+            }
+          >
+            {pageSizeOptions.map((size) => (
+              <MenuItem key={size} value={size}>
+                {size}
+              </MenuItem>
+            ))}
+          </Select>
+          {filteredRows.length > 10 && (
+            <Pagination
+              size="small"
+              count={Math.ceil(
+                filteredRows.length / paginationModel.pageSize
+              )}
+              page={paginationModel.page + 1}
+              onChange={(event, value) =>
+                setPaginationModel({ ...paginationModel, page: value - 1 })
+              }
+              variant="outlined"
+              shape="rounded"
+              color="primary"
+            />
+          )}
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export default TableLatestOldest; */

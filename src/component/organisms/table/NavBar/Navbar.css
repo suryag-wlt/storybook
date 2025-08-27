@@ -1,0 +1,252 @@
+:root {
+  /* colors */
+
+  --body-bg: #ffffff;
+  --Neutral-Color-White: #ffffff;
+  --primary-color: #eba928;
+  --gray-input-field-outline: #d9d9d9;
+  --multi-image-upload-text-color: #396CE8;
+  --Neutral-Color-Black: #1d1d1d;
+  --Gray-Subtitle: #b7b7b7;
+  --Gray-Line: #EFEFEF;
+  --Gray-Background: #F9F9F9;
+  --Gray-Alternate-For-Back: #979797;
+  --Primary-Color-Deactive-Color: #f3cb7e;
+  --drop-image-upload-bg-color: #F6F6F6;
+  --search-bar-bg-color: #FBFBFB;
+  --Gray-Alternate-For-Back:#979797;
+  --font-size-14px: 14px;
+  --font-size-16px: 16px;
+
+  --font-family: "Readex Pro", sans-serif;
+}
+
+.line-toggle-btn{
+
+  position: relative;
+      top: 0px;
+}
+.small.text-muted{
+font-family: var(--font-family);
+font-size: 12px;
+font-weight: 400;
+  top: 5px;
+  left: 3px;
+  position: relative;
+}
+
+
+.navbar {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+  padding: 0;
+  outline: none;
+  border: none;
+  border: none !important;
+}
+
+.navbar-row::before{
+  content: "";
+  position: absolute;
+  top: 11px;
+  left: -1.5rem;
+  background-color: var(--Gray-Line);
+  height: 40.5px;
+  width: 1px;
+  right: 1.5rem;
+
+}
+
+
+.wlt-cutoff-search-input.input-group {
+  position: relative;
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: stretch;
+  width: 493px;
+ 
+
+}
+.wlt-cutoff-navbar .input-group-text{
+  background-color:  #f5f6f7 !important;
+  border: none !important;
+}
+
+.search-input {
+  background-color: #f5f6f7;
+  width: 100%;
+  font-family: var(--font-family) !important;
+  font-weight: 300 !important;
+  font-size: var(--font-size-14px) !important;
+  border: none !important;
+}
+.wlt-cutoff-navbar .search-input::placeholder{
+  color: var(--Gray-Subtitle);
+  font-family: var(--font-family) !important;
+  font-weight: 300 !important;
+  font-size: var(--font-size-14px) !important;
+}
+
+
+.search-input:focus {
+  outline: none !important;
+  border: none !important;
+}
+
+.menu {
+  display: block;
+}
+
+.nav-right-side ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-right-side ul li a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #b7b7b7;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.no-underline {
+  text-decoration: none !important;
+}
+
+
+.dropdown {
+  position: relative;
+  display: flex;
+  background-color: #a42626;
+  margin-left: -10px;
+}
+
+.dropbtn {
+  font-size: 16px;
+  font-weight: 500;
+  border: none;
+  background-color: var(--body-bg);
+  cursor: pointer;
+  flex-direction: column;
+  outline: none;
+  color: var(--Neutral-Color-Black);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.dropdown span {
+  font-size: 12px;
+  font-weight: 400;
+  color:var(--Gray-Alternate-For-Back);
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  min-width: 160px;
+  z-index: 1;
+}
+
+.dropbtn svg{
+  display: block;
+  position: absolute;
+  right: -15px;
+}
+.wlt-cutoff-nav-profile{
+  padding-right: 15px;
+}
+
+
+.dropdown-toggle::after {
+  display: none !important;
+}
+
+.navbar-row {
+  width: 100%;
+  align-items: center !important;
+  position: relative !important;
+}
+
+.input {
+  width: 100%;
+}
+
+
+
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 34px;
+  height: 20px;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  -webkit-transition: .4s;
+  transition: .4s;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 16px;
+  width: 16px;
+  right: 15px;
+  bottom: 2px;
+  background-color: white;
+  -webkit-transition: .4s;
+  transition: .4s;
+}
+
+input:checked+.slider {
+  background-color: #EBA928;
+}
+
+input:focus+.slider {
+  box-shadow: 0 0 1px #EBA928;
+}
+
+input:checked+.slider:before {
+  -webkit-transform: translateX(26px);
+  -ms-transform: translateX(26px);
+  transform: translateX(26px);
+}
+
+.slider.round {
+  border-radius: 34px;
+}
+
+.slider.round:before {
+  border-radius: 50%;
+}
+.switch input:checked + .slider {
+  background-color: #EBA928;
+}
+
+.switch input:checked + .slider:before {
+  transform: translateX(13px);
+}

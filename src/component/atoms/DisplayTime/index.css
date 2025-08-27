@@ -1,0 +1,40 @@
+:root {
+    --body-bg: #ffffff;
+    --Neutral-Color-White: #ffffff;
+    --primary-color: #eba928;
+    --gray-input-field-outline: #d9d9d9;
+    --multi-image-upload-text-color: #396CE8;
+    --Neutral-Color-Black: #1d1d1d;
+    --Gray-Subtitle: #b7b7b7;
+    --Gray-Line: #EFEFEF;
+    --Gray-Background: #F9F9F9;
+    --Gray-Alternate-For-Back: #979797;
+    --Primary-Color-Deactive-Color: #f3cb7e;
+    --drop-image-upload-bg-color: #F6F6F6;
+    --search-bar-bg-color: #FBFBFB;
+    --font-family: 'Readex Pro', sans-serif;
+}
+
+.wlt-cutoff-Display-time {
+    font-family: var(--font-family);
+}
+
+.wlt-cutoff-Display-time .header-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--Neutral-Color-Black);
+}
+
+.wlt-cutoff-Display-time .input-group {
+    border-radius: 4px;
+}
+
+.wlt-cutoff-Display-time .form-control {
+    font-family: var(--font-family);
+    height: 44px;
+
+}
+
+.form-control:disabled {
+    background-color: var(--Neutral-Color-White);
+}

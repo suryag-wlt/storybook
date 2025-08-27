@@ -1,0 +1,143 @@
+:root {
+    --body-bg: #ffffff;
+    --Neutral-Color-White: #ffffff;
+    --primary-color: #eba928;
+    --gray-input-field-outline: #d9d9d9;
+    --multi-image-upload-text-color: #396CE8;
+    --Neutral-Color-Black: #1d1d1d;
+    --Gray-Subtitle: #b7b7b7;
+    --Gray-Line: #EFEFEF;
+    --Gray-Background: #F9F9F9;
+    --Gray-Alternate-For-Back: #979797;
+    --Primary-Color-Deactive-Color: #f3cb7e;
+    --drop-image-upload-bg-color: #F6F6F6;
+    --search-bar-bg-color: #FBFBFB;
+    --font-family: 'Readex Pro', sans-serif;
+}
+
+
+
+
+
+.wlt-cutoff-store-time .form-label {
+  font-family: var(--font-family);
+  font-size: 14px;
+  font-weight: 400;
+  text-align: center;
+}
+
+.wlt-cutoff-store-time .input-group-text {
+  margin-top: 0.313rem;
+}
+
+.wlt-cutoff-store-time .wlt-cutoff-time-input .form-label {
+  display: none;
+}
+
+.wlt-cutoff-store-time .col-xl-4 {
+  width: 100% !important;
+}
+
+.wlt-cutoff-store-time .wlt-cutoff-time-input .form-group {
+  margin-bottom: 0 !important;
+}
+
+.wlt-cutoff-store-time .form-label-main-text {
+  font-family: var(--font-family);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.wlt-cutoff-store-time .day-toggle-time-row {
+  height: 50px !important;
+  width: 100%;
+}
+
+.wlt-cutoff-store-time .form-control {
+  font-family: var(--font-family);
+  font-size: 14px;
+  font-weight: 400;
+  border: 1px solid var(--gray-input-field-outline);
+  border-radius: 4px;
+  padding: 8px;
+  width: 100%;
+
+}
+
+.wlt-cutoff-store-time input[type="time"]::-webkit-calendar-picker-indicator {
+  opacity: 0;
+  cursor: pointer;
+  position: absolute;
+  right: 10px;
+}
+
+/* toggle button */
+.toggle-buttons {
+
+  text-align: center;
+}
+
+.toggle {
+  position: relative;
+  display: inline-block;
+}
+
+.toggle__input {
+  display: none;
+}
+
+.toggle__label {
+  display: block;
+  width: 36px;
+  height: 13px;
+  background-color: #EFEFEF;
+  border-radius: 99px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.toggle__input:checked+.toggle__label::after {
+  left: 23px;
+
+}
+
+.toggle__label::after {
+  content: '';
+  position: absolute;
+  top: -4px;
+  left: 0px;
+  width: 20px;
+  height: 20px;
+  background-color: #FFFFFF;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+  border-radius: 50%;
+  transition: left 0.3s ease;
+}
+
+.toggle__input:checked+.toggle__label {
+  background-color: #F3CB7E;
+}
+
+.toggle__input:checked+.toggle__label::after {
+  background-color: var(--primary-color);
+}
+
+.days {
+  display: flex;
+  justify-content: center;
+
+  align-items: center;
+
+}
+
+.day {
+  width: 50px;
+}
+
+.live {
+  width: 0;
+}
+
+.time-picker-indicator::before{
+  display: none !important;
+}

@@ -1,0 +1,822 @@
+import React, { useState } from "react";
+import "./datatable.css";
+import { DataGrid, GridColDef, GridRowClassNameParams } from "@mui/x-data-grid";
+import Tooltip from "@mui/material/Tooltip";
+import { Menu, MenuItem, Button, Pagination, Select, IconButton } from "@mui/material";
+import { ArrowDropDown, ArrowDropUp } from "@mui/icons-material";
+import KeyboardArrowDownIcon from "@mui/icons-material/KeyboardArrowDown";
+import KeyboardArrowUpIcon from "@mui/icons-material/KeyboardArrowUp";
+interface User {
+  id: number;
+  s_no: number;
+  username: string;
+  view_count: string;
+  view_duration: string;
+  reposts: number;
+  shares: string;
+  saves: number;
+  subscription_status: string;
+}
+
+const rows: User[] = [
+  {
+    id: 1,
+    s_no: 1,
+    username: "Arun_Kumar_21",
+    view_count: "45K",
+    view_duration: "28 Hrs",
+    reposts: 320,
+    shares: "35K",
+    saves: 412,
+    subscription_status: "Subscribed",
+  },
+  {
+    id: 2,
+    s_no: 2,
+    username: "Meera_Jain_08",
+    view_count: "72K",
+    view_duration: "19 Hrs",
+    reposts: 210,
+    shares: "48K",
+    saves: 298,
+    subscription_status: "Not Subscribed",
+  },
+  {
+    id: 3,
+    s_no: 3,
+    username: "Vikram_Rao_33",
+    view_count: "53K",
+    view_duration: "24 Hrs",
+    reposts: 498,
+    shares: "44K",
+    saves: 133,
+    subscription_status: "Subscribed",
+  },
+  {
+    id: 4,
+    s_no: 4,
+    username: "Priya_Sharma_14",
+    view_count: "38K",
+    view_duration: "22 Hrs",
+    reposts: 198,
+    shares: "21K",
+    saves: 177,
+    subscription_status: "Not Subscribed",
+  },
+  {
+    id: 5,
+    s_no: 5,
+    username: "Rahul_Verma_05",
+    view_count: "67K",
+    view_duration: "26 Hrs",
+    reposts: 412,
+    shares: "42K",
+    saves: 223,
+    subscription_status: "Subscribed",
+  },
+  {
+    id: 6,
+    s_no: 6,
+    username: "Sneha_Patil_99",
+    view_count: "29K",
+    view_duration: "15 Hrs",
+    reposts: 145,
+    shares: "13K",
+    saves: 317,
+    subscription_status: "Not Subscribed",
+  },
+  {
+    id: 7,
+    s_no: 7,
+    username: "Anil_Kapoor_22",
+    view_count: "91K",
+    view_duration: "27 Hrs",
+    reposts: 370,
+    shares: "40K",
+    saves: 298,
+    subscription_status: "Subscribed",
+  },
+  {
+    id: 8,
+    s_no: 8,
+    username: "Deepa_Krish_77",
+    view_count: "49K",
+    view_duration: "17 Hrs",
+    reposts: 275,
+    shares: "19K",
+    saves: 182,
+    subscription_status: "Subscribed",
+  },
+  {
+    id: 9,
+    s_no: 9,
+    username: "Yash_Mahajan_03",
+    view_count: "64K",
+    view_duration: "12 Hrs",
+    reposts: 134,
+    shares: "46K",
+    saves: 357,
+    subscription_status: "Not Subscribed",
+  },
+  {
+    id: 10,
+    s_no: 10,
+    username: "Kavita_Nair_61",
+    view_count: "88K",
+    view_duration: "29 Hrs",
+    reposts: 472,
+    shares: "38K",
+    saves: 321,
+    subscription_status: "Subscribed",
+  },
+  {
+    id: 11,
+    s_no: 11,
+    username: "Ravi_Singh_12",
+    view_count: "36K",
+    view_duration: "11 Hrs",
+    reposts: 158,
+    shares: "24K",
+    saves: 216,
+    subscription_status: "Not Subscribed",
+  },
+  {
+    id: 12,
+    s_no: 12,
+    username: "Neha_Joseph_48",
+    view_count: "59K",
+    view_duration: "23 Hrs",
+    reposts: 394,
+    shares: "33K",
+    saves: 402,
+    subscription_status: "Subscribed",
+  },
+
+  {
+    id: 13,
+    s_no: 13,
+    username: "Kavita_Verma_41",
+    view_count: "59K",
+    view_duration: "28 Hrs",
+    reposts: 260,
+    shares: "26K",
+    saves: 486,
+    subscription_status: "Subscribed",
+  },
+  {
+    id: 14,
+    s_no: 14,
+    username: "Vikram_Das_42",
+    view_count: "51K",
+    view_duration: "19 Hrs",
+    reposts: 149,
+    shares: "32K",
+    saves: 335,
+    subscription_status: "Not Subscribed",
+  },
+  {
+    id: 15,
+    s_no: 15,
+    username: "Rahul_Desai_61",
+    view_count: "34K",
+    view_duration: "21 Hrs",
+    reposts: 335,
+    shares: "47K",
+    saves: 124,
+    subscription_status: "Not Subscribed",
+  },
+  {
+    id: 16,
+    s_no: 16,
+    username: "Ravi_Nair_99",
+    view_count: "27K",
+    view_duration: "17 Hrs",
+    reposts: 407,
+    shares: "38K",
+    saves: 342,
+    subscription_status: "Not Subscribed",
+  },
+  {
+    id: 17,
+    s_no: 17,
+    username: "Suman_Goyal_61",
+    view_count: "55K",
+    view_duration: "19 Hrs",
+    reposts: 339,
+    shares: "13K",
+    saves: 490,
+    subscription_status: "Not Subscribed",
+  },
+  {
+    id: 18,
+    s_no: 18,
+    username: "Meera_Patil_12",
+    view_count: "85K",
+    view_duration: "23 Hrs",
+    reposts: 193,
+    shares: "20K",
+    saves: 459,
+    subscription_status: "Not Subscribed",
+  },
+  {
+    id: 19,
+    s_no: 19,
+    username: "Amit_Nair_74",
+    view_count: "62K",
+    view_duration: "18 Hrs",
+    reposts: 312,
+    shares: "33K",
+    saves: 247,
+    subscription_status: "Not Subscribed",
+  },
+  {
+    id: 20,
+    s_no: 20,
+    username: "Divya_Singh_21",
+    view_count: "48K",
+    view_duration: "29 Hrs",
+    reposts: 157,
+    shares: "26K",
+    saves: 144,
+    subscription_status: "Subscribed",
+  },
+  {
+    id: 21,
+    s_no: 21,
+    username: "Karan_Yadav_39",
+    view_count: "34K",
+    view_duration: "22 Hrs",
+    reposts: 154,
+    shares: "43K",
+    saves: 419,
+    subscription_status: "Subscribed",
+  },
+  {
+    id: 22,
+    s_no: 22,
+    username: "Nikita_Goyal_75",
+    view_count: "23K",
+    view_duration: "19 Hrs",
+    reposts: 317,
+    shares: "17K",
+    saves: 327,
+    subscription_status: "Not Subscribed",
+  },
+  {
+    id: 23,
+    s_no: 23,
+    username: "Kavita_Mehta_20",
+    view_count: "68K",
+    view_duration: "20 Hrs",
+    reposts: 227,
+    shares: "43K",
+    saves: 274,
+    subscription_status: "Not Subscribed",
+  },
+  {
+    id: 24,
+    s_no: 24,
+    username: "Meera_Shah_93",
+    view_count: "18K",
+    view_duration: "20 Hrs",
+    reposts: 161,
+    shares: "37K",
+    saves: 263,
+    subscription_status: "Subscribed",
+  },
+  {
+    id: 25,
+    s_no: 25,
+    username: "Nikita_Mahajan_93",
+    view_count: "71K",
+    view_duration: "16 Hrs",
+    reposts: 242,
+    shares: "20K",
+    saves: 254,
+    subscription_status: "Subscribed",
+  },
+  {
+    id: 26,
+    s_no: 26,
+    username: "Deepa_Shah_63",
+    view_count: "17K",
+    view_duration: "22 Hrs",
+    reposts: 161,
+    shares: "11K",
+    saves: 472,
+    subscription_status: "Not Subscribed",
+  },
+  {
+    id: 27,
+    s_no: 27,
+    username: "Raj_Mehta_55",
+    view_count: "34K",
+    view_duration: "26 Hrs",
+    reposts: 169,
+    shares: "25K",
+    saves: 210,
+    subscription_status: "Not Subscribed",
+  },
+  {
+    id: 28,
+    s_no: 28,
+    username: "Deepa_Mahajan_27",
+    view_count: "14K",
+    view_duration: "17 Hrs",
+    reposts: 132,
+    shares: "38K",
+    saves: 140,
+    subscription_status: "Subscribed",
+  },
+  {
+    id: 29,
+    s_no: 29,
+    username: "Amit_Jain_30",
+    view_count: "79K",
+    view_duration: "24 Hrs",
+    reposts: 312,
+    shares: "36K",
+    saves: 456,
+    subscription_status: "Subscribed",
+  },
+  {
+    id: 30,
+    s_no: 30,
+    username: "Priya_Yadav_97",
+    view_count: "15K",
+    view_duration: "21 Hrs",
+    reposts: 172,
+    shares: "21K",
+    saves: 399,
+    subscription_status: "Not Subscribed",
+  },
+  {
+    id: 31,
+    s_no: 31,
+    username: "Amit_Kumar_80",
+    view_count: "21K",
+    view_duration: "28 Hrs",
+    reposts: 158,
+    shares: "46K",
+    saves: 448,
+    subscription_status: "Subscribed",
+  },
+  {
+    id: 32,
+    s_no: 32,
+    username: "Deepa_Krish_58",
+    view_count: "48K",
+    view_duration: "21 Hrs",
+    reposts: 402,
+    shares: "18K",
+    saves: 364,
+    subscription_status: "Subscribed",
+  },
+  {
+    id: 33,
+    s_no: 33,
+    username: "Yash_Mehta_36",
+    view_count: "22K",
+    view_duration: "19 Hrs",
+    reposts: 383,
+    shares: "29K",
+    saves: 385,
+    subscription_status: "Not Subscribed",
+  },
+  {
+    id: 34,
+    s_no: 34,
+    username: "Anil_Shah_39",
+    view_count: "44K",
+    view_duration: "24 Hrs",
+    reposts: 281,
+    shares: "24K",
+    saves: 358,
+    subscription_status: "Subscribed",
+  },
+  {
+    id: 35,
+    s_no: 35,
+    username: "Karan_Kapoor_35",
+    view_count: "46K",
+    view_duration: "24 Hrs",
+    reposts: 294,
+    shares: "33K",
+    saves: 330,
+    subscription_status: "Not Subscribed",
+  },
+  {
+    id: 36,
+    s_no: 36,
+    username: "Suman_Patil_66",
+    view_count: "81K",
+    view_duration: "25 Hrs",
+    reposts: 369,
+    shares: "11K",
+    saves: 451,
+    subscription_status: "Subscribed",
+  },
+  {
+    id: 37,
+    s_no: 37,
+    username: "Sneha_Desai_21",
+    view_count: "30K",
+    view_duration: "18 Hrs",
+    reposts: 398,
+    shares: "34K",
+    saves: 409,
+    subscription_status: "Not Subscribed",
+  },
+  {
+    id: 38,
+    s_no: 38,
+    username: "Meera_Mehta_84",
+    view_count: "27K",
+    view_duration: "22 Hrs",
+    reposts: 320,
+    shares: "21K",
+    saves: 466,
+    subscription_status: "Subscribed",
+  },
+  {
+    id: 39,
+    s_no: 39,
+    username: "Sneha_Desai_14",
+    view_count: "71K",
+    view_duration: "23 Hrs",
+    reposts: 379,
+    shares: "47K",
+    saves: 244,
+    subscription_status: "Subscribed",
+  },
+  {
+    id: 40,
+    s_no: 40,
+    username: "Meera_Yadav_35",
+    view_count: "23K",
+    view_duration: "20 Hrs",
+    reposts: 243,
+    shares: "35K",
+    saves: 488,
+    subscription_status: "Not Subscribed",
+  },
+  {
+    id: 41,
+    s_no: 41,
+    username: "Karan_Nair_75",
+    view_count: "36K",
+    view_duration: "22 Hrs",
+    reposts: 382,
+    shares: "30K",
+    saves: 496,
+    subscription_status: "Subscribed",
+  },
+  {
+    id: 42,
+    s_no: 42,
+    username: "Kavita_Patil_96",
+    view_count: "58K",
+    view_duration: "26 Hrs",
+    reposts: 320,
+    shares: "21K",
+    saves: 399,
+    subscription_status: "Not Subscribed",
+  },
+  {
+    id: 43,
+    s_no: 43,
+    username: "Deepa_Patil_44",
+    view_count: "65K",
+    view_duration: "24 Hrs",
+    reposts: 238,
+    shares: "45K",
+    saves: 293,
+    subscription_status: "Subscribed",
+  },
+  {
+    id: 44,
+    s_no: 44,
+    username: "Geeta_Singh_73",
+    view_count: "80K",
+    view_duration: "23 Hrs",
+    reposts: 190,
+    shares: "20K",
+    saves: 231,
+    subscription_status: "Subscribed",
+  },
+  {
+    id: 45,
+    s_no: 45,
+    username: "Manoj_Mehta_67",
+    view_count: "21K",
+    view_duration: "22 Hrs",
+    reposts: 267,
+    shares: "22K",
+    saves: 412,
+    subscription_status: "Not Subscribed",
+  },
+  {
+    id: 46,
+    s_no: 46,
+    username: "Ravi_Jain_27",
+    view_count: "31K",
+    view_duration: "19 Hrs",
+    reposts: 454,
+    shares: "26K",
+    saves: 423,
+    subscription_status: "Subscribed",
+  },
+  {
+    id: 47,
+    s_no: 47,
+    username: "Nikita_Rao_74",
+    view_count: "15K",
+    view_duration: "27 Hrs",
+    reposts: 391,
+    shares: "27K",
+    saves: 401,
+    subscription_status: "Subscribed",
+  },
+  {
+    id: 48,
+    s_no: 48,
+    username: "Sneha_Patil_86",
+    view_count: "35K",
+    view_duration: "22 Hrs",
+    reposts: 252,
+    shares: "20K",
+    saves: 172,
+    subscription_status: "Not Subscribed",
+  },
+  {
+    id: 49,
+    s_no: 49,
+    username: "Anil_Mehta_86",
+    view_count: "30K",
+    view_duration: "27 Hrs",
+    reposts: 184,
+    shares: "17K",
+    saves: 450,
+    subscription_status: "Subscribed",
+  },
+  {
+    id: 50,
+    s_no: 50,
+    username: "Geeta_Mehta_58",
+    view_count: "74K",
+    view_duration: "29 Hrs",
+    reposts: 473,
+    shares: "38K",
+    saves: 475,
+    subscription_status: "Not Subscribed",
+  },
+];
+
+function DataGridProDemo() {
+  const [searchText, setSearchText] = React.useState("");
+  const [filteredRows, setFilteredRows] = React.useState<User[]>([]);
+  const [subscriptionFilter, setSubscriptionFilter] = useState<string>("");
+  const [anchorEl, setAnchorEl] = useState<null | HTMLElement>(null);
+  const open = Boolean(anchorEl);
+
+  const handleHeaderClick = (event: React.MouseEvent<HTMLElement>) => {
+    setAnchorEl(event.currentTarget);
+  };
+
+  const handleClose = () => {
+    setAnchorEl(null);
+  };
+
+  const handleSubscriptionChange = (value: string) => {
+    setSubscriptionFilter(value);
+    setAnchorEl(null);
+  };
+
+  const pageSizeOptions = [10, 20, 30, 40, 50];
+
+  const [paginationModel, setPaginationModel] = useState({
+    pageSize: 10,
+    page: 0,
+  });
+const [expandedRowId, setExpandedRowId] = useState<number | null>(null);
+
+  React.useEffect(() => {
+    const filtered = rows.filter((row) => {
+      return (
+        row.username.toLowerCase().includes(searchText.toLowerCase()) &&
+        (subscriptionFilter
+          ? row.subscription_status === subscriptionFilter
+          : true)
+      );
+    });
+    setFilteredRows(filtered);
+  }, [searchText, subscriptionFilter]);
+
+  const columns: GridColDef<User>[] = [
+{
+  field: "expand",
+  headerName: "",
+  width: 50,
+  sortable: false,
+  disableColumnMenu: true,
+  renderCell: (params) => {
+    const isExpanded = expandedRowId === params.id;
+    return (
+      <IconButton
+        onClick={() =>
+          setExpandedRowId(isExpanded ? null : (params.id as number))
+        }
+        size="small"
+      >
+        {isExpanded ? <KeyboardArrowUpIcon /> : <KeyboardArrowDownIcon />}
+      </IconButton>
+    );
+  },
+},
+
+    { field: "s_no", headerName: "S.No", width: 90 },
+    { field: "username", headerName: "User Name", width: 180 },
+    { field: "view_count", headerName: "View Count", width: 140 },
+    { field: "view_duration", headerName: "View Duration", width: 150 },
+    { field: "reposts", headerName: "Reposts", width: 110 },
+    { field: "shares", headerName: "Shares", width: 110 },
+    { field: "saves", headerName: "Saves", width: 110 },
+    {
+      field: "subscription_status",
+      headerName: "Subscription Status",
+      width: 200,
+      renderHeader: () => (
+        <>
+          <Button
+            onClick={handleHeaderClick}
+            endIcon={open ? <ArrowDropUp /> : <ArrowDropDown />}
+            style={{ textTransform: "none" }}
+            className="dropdown-button"
+          >
+            Subscription Status
+          </Button>
+          <Menu anchorEl={anchorEl} open={open} onClose={handleClose}>
+            <MenuItem
+              onClick={() => handleSubscriptionChange("")}
+              style={{
+                color: subscriptionFilter === "" ? "#EBA928" : "inherit",
+              }}
+            >
+              All
+            </MenuItem>
+            <MenuItem
+              onClick={() => handleSubscriptionChange("Subscribed")}
+              style={{
+                color:
+                  subscriptionFilter === "Subscribed" ? "#EBA928" : "inherit",
+              }}
+            >
+              Subscribed
+            </MenuItem>
+            <MenuItem
+              onClick={() => handleSubscriptionChange("Not Subscribed")}
+              style={{
+                color:
+                  subscriptionFilter === "Not Subscribed"
+                    ? "#EBA928"
+                    : "inherit",
+              }}
+            >
+              Not Subscribed
+            </MenuItem>
+          </Menu>
+        </>
+      ),
+    },
+    {
+      field: "action",
+      headerName: "Action",
+      width: 100,
+      sortable: false,
+      filterable: false,
+      renderCell: () => (
+        <Tooltip title="Chat" placement="top" arrow>
+          <div style={{ display: "flex", alignItems: "center", gap: "4px" }}>
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 20 20"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M4.54562 12.5001L0.833496 15.4167V2.50008C0.833496 2.03985 1.2066 1.66675 1.66683 1.66675H14.1668C14.6271 1.66675 15.0002 2.03985 15.0002 2.50008V12.5001H4.54562ZM3.96918 10.8334H13.3335V3.33341H2.50016V11.9877L3.96918 10.8334ZM6.66683 14.1667H15.1978L16.6668 15.321V6.66675H17.5002C17.9604 6.66675 18.3335 7.03985 18.3335 7.50008V18.7501L14.6214 15.8334H7.50016C7.03993 15.8334 6.66683 15.4603 6.66683 15.0001V14.1667Z"
+                fill="#EBA928"
+              />
+            </svg>
+          </div>
+        </Tooltip>
+      ),
+    },
+  ];
+  
+
+  return (
+    <div className="container">
+      <div style={{ height: "100%", width: "100%" }}>
+        <label htmlFor="" className="mb-2"> Entendable Table</label>
+        <div className="table-container">
+          <div className="input-group">
+            <span className="input-group-text">
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 18 18"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M13.5233 12.4626L16.7353 15.6746L15.6746 16.7353L12.4626 13.5233C11.3077 14.4473 9.843 15 8.25 15C4.524 15 1.5 11.976 1.5 8.25C1.5 4.524 4.524 1.5 8.25 1.5C11.976 1.5 15 4.524 15 8.25C15 9.843 14.4473 11.3077 13.5233 12.4626ZM12.0185 11.9061C12.9356 10.9609 13.5 9.6717 13.5 8.25C13.5 5.34938 11.1506 3 8.25 3C5.34938 3 3 5.34938 3 8.25C3 11.1506 5.34938 13.5 8.25 13.5C9.6717 13.5 10.9609 12.9356 11.9061 12.0185L12.0185 11.9061Z"
+                  fill="#EBA928"
+                />
+              </svg>
+            </span>
+            <input
+              type="text"
+              className="border-0 rounded-0 search-input"
+              placeholder="Search "
+              value={searchText}
+              onChange={(e) => setSearchText(e.target.value)}
+            />
+          </div>
+        </div>
+        <DataGrid
+          rows={filteredRows.slice(
+            paginationModel.page * paginationModel.pageSize,
+            (paginationModel.page + 1) * paginationModel.pageSize
+          )}
+          columns={columns}
+          disableColumnSelector
+          disableColumnSorting
+          initialState={{
+            pagination: {
+              paginationModel: {
+                page: 0, 
+              },
+            },
+          }}
+          pageSizeOptions={pageSizeOptions} 
+          disableRowSelectionOnClick={true}
+          getRowClassName={(params: GridRowClassNameParams) =>
+            params.indexRelativeToCurrentPage % 2 === 0 ? "even-row" : ""
+          }
+          checkboxSelection={true}
+          localeText={{
+            paginationRowsPerPage: "Items per page:",
+          }}
+        />
+        <div className="pagination">
+          <Select
+            className="Items_per_page"
+            labelId="page-size-label"
+            value={paginationModel.pageSize}
+            onChange={(e) =>
+              setPaginationModel({
+                ...paginationModel,
+                pageSize: Number(e.target.value),
+                page: 0,
+              })
+            }
+            MenuProps={{
+              classes: { paper: "custom-select-dropdown" },
+              anchorOrigin: {
+                vertical: "top",
+                horizontal: "left",
+              },
+              transformOrigin: {
+                vertical: "bottom",
+                horizontal: "left",
+              },
+            }}
+          >
+            {pageSizeOptions.map((size) => (
+              <MenuItem key={size} value={size}>
+                {size}
+              </MenuItem>
+            ))}
+          </Select>
+
+          <Pagination
+            size="small"
+            count={Math.ceil(filteredRows.length / paginationModel.pageSize)}
+            page={paginationModel.page + 1}
+            onChange={(event, value) =>
+              setPaginationModel({ ...paginationModel, page: value - 1 })
+            }
+            variant="outlined"
+            shape="rounded"
+            color="primary"
+          />
+        </div>
+      </div>
+    </div>
+  );
+}
+
+
+export default DataGridProDemo;      
